@@ -1,0 +1,18 @@
+loading gpt-2 small…
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 25212.50it/s]
+Building depth-4 codebook…
+  1959 entries
+  L0 MLP: pre torch.Size([1200, 128]), post torch.Size([1200, 128])
+    fit 128 dims in 9.3s, MSE [min=2.43e-04 med=1.13e-01 max=9.09e-01], below_0.01: 19/128
+  L6 MLP: pre torch.Size([1200, 128]), post torch.Size([1200, 128])
+    fit 128 dims in 9.1s, MSE [min=1.71e-03 med=7.44e-02 max=1.72e+00], below_0.01: 26/128
+  L11 MLP: pre torch.Size([1200, 128]), post torch.Size([1200, 128])
+    fit 128 dims in 9.0s, MSE [min=7.23e-04 med=4.95e-02 max=1.01e+00], below_0.01: 18/128
+  L0.ln_1 random dirs (n=32): fit in 2.2s, MSE [min=7.79e-02 med=1.67e-01 max=3.45e-01], below_0.01: 0/32
+  L6.ln_1 random dirs (n=32): fit in 2.4s, MSE [min=5.33e-02 med=1.14e-01 max=3.16e-01], below_0.01: 0/32
+  L11.ln_1 random dirs (n=32): fit in 2.3s, MSE [min=5.67e-02 med=1.42e-01 max=4.63e-01], below_0.01: 0/32
+  L0.ln_1 PCA dirs (n=16): fit in 1.1s, MSE [min=8.52e-03 med=3.23e-02 max=1.89e-01], below_0.01: 2/16
+  L6.ln_1 PCA dirs (n=16): fit in 1.2s, MSE [min=1.22e-02 med=6.02e-02 max=1.09e-01], below_0.01: 0/16
+  L11.ln_1 PCA dirs (n=16): fit in 1.1s, MSE [min=1.30e-02 med=4.50e-02 max=9.77e-02], below_0.01: 0/16
+
+results: /Users/pedro/Desktop/eml_v2/results/e10_mlp_neuron.tsv, /Users/pedro/Desktop/eml_v2/results/e10_mlp_neuron.json

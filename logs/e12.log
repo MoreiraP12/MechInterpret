@@ -1,0 +1,57 @@
+  tanh D=0: |C|=2 best_mse=5.148e-03 form=x
+  tanh D=1: |C|=6 best_mse=5.148e-03 form=x
+  tanh D=2: |C|=20 best_mse=5.148e-03 form=eml(1,eml(x,1))
+  tanh D=3: |C|=102 best_mse=5.148e-03 form=eml(1,eml(x,1))
+  tanh D=4: |C|=1959 best_mse=5.113e-03 form=eml(eml(1,eml(eml(1,1),eml(x,1))),eml(x,1))
+  sigmoid D=0: |C|=2 best_mse=1.245e-03 form=x
+  sigmoid D=1: |C|=6 best_mse=1.245e-03 form=x
+  sigmoid D=2: |C|=20 best_mse=1.245e-03 form=x
+  sigmoid D=3: |C|=102 best_mse=1.245e-03 form=eml(eml(1,eml(1,1)),eml(x,1))
+  sigmoid D=4: |C|=1959 best_mse=1.091e-03 form=eml(eml(eml(1,eml(1,1)),eml(eml(1,1),eml(x,1))),em
+  gelu D=0: |C|=2 best_mse=2.298e-01 form=x
+  gelu D=1: |C|=6 best_mse=3.995e-02 form=eml(x,1)
+  gelu D=2: |C|=20 best_mse=1.128e-02 form=eml(x,eml(1,x))
+  gelu D=3: |C|=102 best_mse=1.128e-02 form=eml(x,eml(1,x))
+  gelu D=4: |C|=1959 best_mse=7.959e-03 form=eml(x,eml(1,eml(eml(1,1),eml(1,x))))
+  sin D=0: |C|=2 best_mse=4.388e-02 form=x
+  sin D=1: |C|=6 best_mse=4.388e-02 form=x
+  sin D=2: |C|=20 best_mse=4.388e-02 form=x
+  sin D=3: |C|=102 best_mse=4.388e-02 form=x
+  sin D=4: |C|=1959 best_mse=4.388e-02 form=eml(eml(1,eml(eml(1,1),1)),eml(x,1))
+  cos D=0: |C|=2 best_mse=4.768e-01 form=x
+  cos D=1: |C|=6 best_mse=1.239e-01 form=eml(1,x)
+  cos D=2: |C|=20 best_mse=6.381e-02 form=eml(1,eml(1,x))
+  cos D=3: |C|=102 best_mse=1.467e-02 form=eml(eml(1,eml(1,x)),eml(1,eml(1,x)))
+  cos D=4: |C|=1959 best_mse=3.418e-03 form=eml(eml(1,eml(eml(1,1),x)),eml(eml(1,eml(1,1)),eml
+  gauss D=0: |C|=2 best_mse=1.220e-01 form=x
+  gauss D=1: |C|=6 best_mse=1.974e-02 form=eml(1,x)
+  gauss D=2: |C|=20 best_mse=9.427e-03 form=eml(1,eml(1,x))
+  gauss D=3: |C|=102 best_mse=3.911e-03 form=eml(eml(1,eml(1,x)),eml(1,eml(1,x)))
+  gauss D=4: |C|=1959 best_mse=3.193e-03 form=eml(eml(1,eml(1,x)),eml(eml(1,eml(1,x)),eml(x,eml(
+  x_sq D=0: |C|=2 best_mse=7.313e+00 form=x
+  x_sq D=1: |C|=6 best_mse=2.897e+00 form=eml(1,x)
+  x_sq D=2: |C|=20 best_mse=6.520e-01 form=eml(x,eml(x,1))
+  x_sq D=3: |C|=102 best_mse=2.299e-01 form=eml(eml(1,eml(1,x)),x)
+  x_sq D=4: |C|=1959 best_mse=1.183e-01 form=eml(eml(1,eml(x,eml(x,1))),eml(x,eml(eml(1,1),eml(
+  linear2 D=0: |C|=2 best_mse=6.524e-31 form=x
+  linear2 D=1: |C|=6 best_mse=6.524e-31 form=x
+  linear2 D=2: |C|=20 best_mse=6.524e-31 form=x
+  linear2 D=3: |C|=102 best_mse=6.524e-31 form=x
+  linear2 D=4: |C|=1959 best_mse=6.524e-31 form=x
+  abs D=0: |C|=2 best_mse=7.558e-01 form=x
+  abs D=1: |C|=6 best_mse=1.475e-01 form=eml(1,x)
+  abs D=2: |C|=20 best_mse=6.411e-02 form=eml(1,eml(1,x))
+  abs D=3: |C|=102 best_mse=4.471e-03 form=eml(eml(1,eml(1,x)),eml(1,eml(1,x)))
+  abs D=4: |C|=1959 best_mse=5.722e-04 form=eml(eml(1,eml(eml(1,1),x)),eml(eml(1,eml(1,1)),eml
+  lorentz D=0: |C|=2 best_mse=8.489e-02 form=x
+  lorentz D=1: |C|=6 best_mse=7.612e-03 form=eml(1,x)
+  lorentz D=2: |C|=20 best_mse=3.604e-03 form=eml(eml(1,1),eml(1,x))
+  lorentz D=3: |C|=102 best_mse=2.398e-03 form=eml(eml(1,eml(1,x)),eml(x,eml(x,1)))
+  lorentz D=4: |C|=1959 best_mse=1.973e-03 form=eml(eml(1,eml(eml(1,1),eml(1,x))),eml(eml(1,1),eml
+
+Quotienting depth-4 catalog by output-affine equivalence…
+  total entries: 1959
+  constants: 118
+  unique non-constant equiv classes: 1086
+
+results: /Users/pedro/Desktop/eml_v2/results/e12_rate.tsv, /Users/pedro/Desktop/eml_v2/results/e12_quotient.json

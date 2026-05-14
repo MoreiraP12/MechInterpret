@@ -1,0 +1,17 @@
+model	norm_name	H	r²>0.9	r²>0.5	n_probed	strong<0.01	strong<0.05	best_mse
+gpt2	transformer.h.0.ln_1	768	747	768	16	16	16	3.28e-03
+gpt2	transformer.h.4.ln_1	768	758	765	16	16	16	4.83e-03
+gpt2	transformer.h.8.ln_1	768	761	766	16	16	16	3.92e-03
+gpt2	transformer.ln_f	768	768	768	16	0	16	1.14e-02
+distilgpt2	transformer.h.0.ln_1	768	753	768	16	16	16	3.31e-03
+distilgpt2	transformer.h.2.ln_1	768	761	764	16	16	16	4.55e-03
+distilgpt2	transformer.h.4.ln_1	768	761	765	16	16	16	5.54e-03
+distilgpt2	transformer.ln_f	768	757	762	16	2	16	9.07e-03
+EleutherAI/pythia-160m	gpt_neox.layers.0.input_layernorm	768	768	768	16	16	16	2.05e-03
+EleutherAI/pythia-160m	gpt_neox.layers.4.input_layernorm	768	204	745	16	0	16	1.27e-02
+EleutherAI/pythia-160m	gpt_neox.layers.8.input_layernorm	768	438	756	16	0	16	1.35e-02
+EleutherAI/pythia-160m	gpt_neox.final_layer_norm	768	2	160	16	0	0	6.06e-02
+EleutherAI/pythia-410m	gpt_neox.layers.0.input_layernorm	1024	1024	1024	16	16	16	1.40e-03
+EleutherAI/pythia-410m	gpt_neox.layers.8.input_layernorm	1024	497	982	16	15	16	5.88e-03
+EleutherAI/pythia-410m	gpt_neox.layers.16.input_layernorm	1024	643	1014	16	11	16	7.29e-03
+EleutherAI/pythia-410m	gpt_neox.final_layer_norm	1024	852	1023	16	0	15	3.41e-02

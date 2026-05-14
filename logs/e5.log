@@ -1,0 +1,19 @@
+depth	n_unique	n_new	cum_unique	wall_s
+0	2	2	2	0.0
+1	2	4	6	0.0
+2	6	14	20	0.0
+3	20	82	102	0.0
+4	102	1857	1959	0.2
+
+Classifying unique evaluations…
+
+Class histogram:
+kind         count
+complex        1767
+const           118
+poly4            37
+poly3            26
+linear            9
+exp_pos           1
+poly2             1
+total          1959

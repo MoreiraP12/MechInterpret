@@ -1,0 +1,36 @@
+Building depth-4 codebook…
+  1959 entries
+
+=== gpt2 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 17863.51it/s]
+  loaded gpt2: 25 norm modules, hidden_dim=768
+  transformer.h.0.ln_1: H=768 tokens=540 r²>0.9: 747/768 (97%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.h.4.ln_1: H=768 tokens=540 r²>0.9: 758/768 (99%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.h.8.ln_1: H=768 tokens=540 r²>0.9: 761/768 (99%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.ln_f: H=768 tokens=540 r²>0.9: 768/768 (100%); probed=16 strong<0.01: 0/16 <0.05: 16/16
+
+=== distilgpt2 ===
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 13576.69it/s]
+  loaded distilgpt2: 13 norm modules, hidden_dim=768
+  transformer.h.0.ln_1: H=768 tokens=540 r²>0.9: 753/768 (98%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.h.2.ln_1: H=768 tokens=540 r²>0.9: 761/768 (99%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.h.4.ln_1: H=768 tokens=540 r²>0.9: 761/768 (99%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  transformer.ln_f: H=768 tokens=540 r²>0.9: 757/768 (99%); probed=16 strong<0.01: 2/16 <0.05: 16/16
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10857.52it/s]
+  loaded EleutherAI/pythia-160m: 25 norm modules, hidden_dim=768
+  gpt_neox.layers.0.input_layernorm: H=768 tokens=540 r²>0.9: 768/768 (100%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  gpt_neox.layers.4.input_layernorm: H=768 tokens=540 r²>0.9: 204/768 (27%); probed=16 strong<0.01: 0/16 <0.05: 16/16
+  gpt_neox.layers.8.input_layernorm: H=768 tokens=540 r²>0.9: 438/768 (57%); probed=16 strong<0.01: 0/16 <0.05: 16/16
+  gpt_neox.final_layer_norm: H=768 tokens=540 r²>0.9: 2/768 (0%); probed=16 strong<0.01: 0/16 <0.05: 0/16
+
+=== EleutherAI/pythia-410m ===
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 8130.11it/s]
+  loaded EleutherAI/pythia-410m: 49 norm modules, hidden_dim=1024
+  gpt_neox.layers.0.input_layernorm: H=1024 tokens=540 r²>0.9: 1024/1024 (100%); probed=16 strong<0.01: 16/16 <0.05: 16/16
+  gpt_neox.layers.8.input_layernorm: H=1024 tokens=540 r²>0.9: 497/1024 (49%); probed=16 strong<0.01: 15/16 <0.05: 16/16
+  gpt_neox.layers.16.input_layernorm: H=1024 tokens=540 r²>0.9: 643/1024 (63%); probed=16 strong<0.01: 11/16 <0.05: 16/16
+  gpt_neox.final_layer_norm: H=1024 tokens=540 r²>0.9: 852/1024 (83%); probed=16 strong<0.01: 0/16 <0.05: 15/16
+
+results: /Users/pedro/Desktop/eml_v2/results/e11_cross_model.tsv, /Users/pedro/Desktop/eml_v2/results/e11_cross_model.json

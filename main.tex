@@ -1,0 +1,337 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+
+% Core packages
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Paragraphs
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65\baselineskip}
+\setlist[itemize]{leftmargin=1.5em,itemsep=0.15em,topsep=0.15em}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=0.15em,topsep=0.15em}
+
+\newcommand{\rTwo}{r^{2}}
+\newcommand{\dLoss}{\Delta\mathrm{loss}}
+\newcommand{\normmod}{\textnormal{\textsc{Norm}}}
+\newcommand{\bos}{\textnormal{\textsc{BOS}}}
+\newcommand{\model}[1]{\textnormal{\textsc{#1}}}
+\newcommand{\ours}{\textnormal{\textsc{AxisProbe}}}
+
+\title{Attention sinks dominate the depth-wise U-shape\\of transformer residual streams}
+\author{Anonymous Authors}
+\date{Anonymized workshop submission, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How much of a transformer's hidden state actually mixes across channels,
+and how much just passes through? We answer this with a five-line probe:
+at every \texttt{LayerNorm} or \texttt{RMSNorm}, we measure the per-channel
+correlation between the module's input and output. A channel that correlates
+perfectly with itself is axis-aligned -- the normalization is rescaling it,
+not rotating it into a mixture; lower correlation means real mixing.
+Applied to 23 decoder-only models from 70M to 3B parameters, the resulting
+per-layer ``axis-aligned fraction'' becomes a sharp fingerprint of where
+and how a model does its work. Most attention transformers we test trace
+a depth-wise U-shape on prose -- high at
+the embedding, low at mid-network, high again near the readout. Mamba and RWKV produce the opposite profile: a long
+axis-aligned plateau, then a sharp cliff in the last few layers. This valley, however, does not encode content. Changing the calibration domain -- from prose to code, mathematics, or multilingual text -- shifts it substantially. In TinyLlama-1.1B, it collapses entirely onto the \bos\ token, leaving every other position axis-aligned. Two causal interventions further place it in attention-sink territory rather than in the content-prediction pathway. 
+At the valley, nearly all of the variance is concentrated in a single direction. Ablating that direction during the forward pass costs almost nothing in next-token loss; the directions that truly carry content are much smaller in magnitude, hidden beneath this dominant mode. 
+The mixing at the embedding and readout, by contrast, is load-bearing: a transformer constrained to keep those layers axis-aligned suffers measurable loss in matched training runs. The diagnostic itself is a single forward pass and runs on any decoder.
+
+\end{abstract}
+
+\section{Introduction}
+The transformer residual stream is the central object of modern mechanistic interpretability. It
+is where superposed features, sparse-autoencoder latents, induction circuits, and
+logit-relevant directions are read out. Yet the most common residual-stream summaries—total norm,
+principal components, effective rank, or downstream feature dictionaries—hide a basic geometric question: \textit{when does the model preserve the coordinate system it was given, and when does it rotate computation into a basis where individual channels no longer behave independently?}
+We propose a deliberately small diagnostic that answers this question with one forward pass. 
+We measure one number per normalization module in 23 small language models. At each \texttt{LayerNorm} or \texttt{RMSNorm}, the paired input $X$ and output $Y$ are tensors of shape $N \times H$ collected from one forward pass on calibration text. For each hidden channel,
+\begin{equation}
+    \rTwo_c \;=\; \operatorname{corr}\!\left(X_{:,c}, Y_{:,c}\right)^2,
+\end{equation}
+and the summary at each layer is
+\begin{equation}
+    f(\ell) \;=\; \frac{1}{H}\sum_{c=1}^{H} \mathbf{1}\{\rTwo_{c,\ell} > 0.9\}.
+\end{equation}
+High $f$ at a layer says most channels pass through that module almost like a univariate affine map of themselves; the residual stream is approximately aligned with the model's coordinate basis. Low $f$ indicates cross-channel dependence at this layer, either through shared normalization statistics or basis
+rotation.
+
+On prose calibration, the 18 attention transformers in our scan often produce a depth-wise U-shape in $f$: high at the embedding, low in the middle, high again near the readout. The 5 non-attention models we tested (three Mamba checkpoints, two RWKV-4 checkpoints) produce the opposite curve. Their $f$ stays at 97--100\% through most of the network and drops to 0--4\% only in the last few layers, with no recovery. 
+
+We then ask what the U-shape is. The natural hypothesis is that the trough tracks the model's prose-processing circuit. Two pieces of evidence argue against that hypothesis. First, forcing the first and last layers to stay axis-aligned during training (removing the mixing at the ends of the U) underperforms a smaller unconstrained baseline on TinyStories. If the trough were where the model processes prose, flattening the U-shape at the endpoints should leave loss unchanged. Instead, loss rises. A second test agrees: in five models, the top singular direction at the trough carries 94.7--99.9\% of the variance, yet projecting it out of the forward pass costs at most 0.13 nats across prose, code, mathematics, and multilingual text, and at most 0.05 nats in the BOS-localized cases. Both observations match the attention-sink and massive-activation literature (Xiao et al., 2024; Sun et al., 2024): the network has built a high-variance direction to absorb attention mass, but does not use it to predict the next token.
+
+Higher-$K$ ablations reveal two regimes. In SmolLM-135M and TinyLlama-1.1B, where the trough sits at the BOS position, projecting larger subspaces also costs almost nothing. In Pythia-160m, where the trough spreads across non-BOS positions, $K = 25$ ablation on non-\bos\ positions costs $+0.76$ nats on prose against $+0.25$ on code and $+0.33$ on math, a 3:1 prose selectivity that is absent at $K = 1$. The dominant sink direction and a content-bearing rotated subspace can coexist; only the second is load-bearing for next-token prediction.
+
+Our contributions are:
+
+% \begin{itemize}
+%     \item A single-pass per-channel $\rTwo$ probe gives a stable per-layer architectural signature.
+%     \item Attention transformers between 70M and 3B parameters exhibit a depth-wise U-shape in $f$ on prose; Mamba and RWKV exhibit a late cliff.
+%     \item In TinyLlama-1.1B and SmolLM-135M the trough is BOS-localized. In Pythia-160m and OPT-125m it is distributed across non-BOS positions.
+%     \item A hard axis-alignment prior at the U's endpoint layers underperforms a smaller unconstrained baseline.
+%     \item The top singular direction of the trough explains $\geq 99\%$ of variance in five models yet is essentially free to ablate. Higher-$K$ ablation is load-bearing only in distributed-trough models.
+% \end{itemize}
+
+\begin{itemize}
+    \item A drop-in, single-forward-pass diagnostic for residual-stream geometry that runs on any decoder.
+    \item An architectural taxonomy: attention transformers split into BOS-localized vs.\ distributed troughs; Mamba and RWKV occupy a distinct late-cliff regime.
+    \item Causal evidence placing the U's trough in attention-sink territory, with higher-$K$ ablation revealing that content-bearing rotated subspaces coexist with the sink in distributed-trough models.
+\end{itemize}
+
+
+Attention sinks (Xiao et al., 2024) and massive activations (Sun et al., 2024) independently identified a high-variance non-semantic residual direction. Our probe places these phenomena within a single per-depth curve readable from any decoder.
+
+
+\section{Method}
+
+\subsection{The axis-alignment probe}
+
+For each model $\mathcal{M}$ and calibration text $T$, we run a single forward pass with hooks on every \texttt{LayerNorm}, \texttt{RMSNorm}, or model-specific equivalent module. The hook saves paired tensors $X, Y \in \mathbb{R}^{N\times H}$, with $N$ collapsing batch and token dimensions. For each channel we compute the centered Pearson correlation between $X_{:,c}$ and $Y_{:,c}$, square it, and threshold at $0.9$. The threshold is conservative. At $0.9$, the layer's action on channel $c$ is well-approximated by a univariate affine map of $X_{:,c}$. We checked the architectural and distributional claims below at thresholds 0.85 and 0.95 and they hold.
+
+\subsection{Calibration distributions and models}
+
+We use six calibration distributions, each about 700 tokens: English prose drawn from literary openings, Python and JavaScript code, theorem-style LaTeX math, dialogue, instruction-tuning text, and a multilingual mix. For the position-conditional analysis (§3.4) we recompute $\rTwo_c$ separately on each token-position bucket.
+
+The attention-transformer set has 18 models: GPT-2 (124M and 355M), OPT (125M and 350M), Bloom-560m, Pythia (70M, 160M, 410M, 1B, 1.4B), Phi-1.5, SmolLM (135M and 360M), SmolLM2-135M, Qwen2.5-0.5B, TinyLlama-1.1B, StableLM-3B, and OLMo-1B. The non-attention set has three Mamba checkpoints (130M, 370M, 790M) and two RWKV-4 checkpoints (169M, 430M).
+
+\subsection{Effective rank}
+
+To check whether the trough is a true increase in dimensionality or only a rotation of an already-low-rank manifold, we report the participation ratio
+\begin{equation}
+    \operatorname{PR}(X) \;=\; \frac{\big(\sum_i \lambda_i\big)^2}{\sum_i \lambda_i^2},
+\end{equation}
+where $\lambda_i$ are squared singular values of the centered residual stream $X - \bar X$. We use the normalized form $\mathrm{PR}/H$. In every probed layer of every probed model, $\mathrm{PR}/H$ lies in 0.1--5\%.
+
+\subsection{Trough-direction ablation}
+
+At the trough layer of each model we SVD the prose residual stream and intervene during a separate forward pass by projecting out the top $K$ right singular vectors:
+\begin{equation}
+    y' \;\leftarrow\; y - m(t)\, y V_K V_K^\top.
+\end{equation}
+The position mask $m(t)$ restricts the intervention to all positions, the BOS position only ($t = 0$), or non-BOS positions ($t \geq 1$). We measure $\dLoss$ relative to the unablated model on held-out prose, code, math, and multilingual text. The sweep is $K \in \{1, 5, 25\}$ at each of the three position scopes.
+
+\subsection{Training-test configurations}
+
+To test the U-shape as a hard inductive bias, we train three decoder transformers from scratch on 8M TinyStories tokens with GPT-2 BPE, sequence length 192, bf16, AdamW, 8000 optimization steps on a T4 GPU. The baseline is an 8-layer, width-288 model (7.98M non-embedding parameters). The U-aware variant keeps the same width and depth but at layers $\{0, 1, 6, 7\}$ replaces softmax attention with per-channel causal convolution and diagonalizes the MLP, yielding 4.02M non-embedding parameters. The smaller control is a standard 8-layer, width-200 model (3.85M non-embedding parameters), so the U-aware variant has about 4\% more non-embedding capacity than the smaller control.
+
+\begin{table}[t]
+\centering
+\caption{Training-test configurations on TinyStories. The U-aware variant hard-codes diagonal compute at the layers where attention transformers naturally show high $f$.}
+\label{tab:train-configs}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & $H$ & Layers & Heads & FF & Non-emb.\ params \\
+\midrule
+Baseline & 288 & 8 & 6 & 1152 & 7.98M \\
+U-aware  & 288 & 8 & 6 & 1152 & 4.02M \\
+Smaller  & 200 & 8 & 4 &  800 & 3.85M \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section{Results}
+
+\subsection{Stability of the probe}
+
+Across 10 disjoint prose bootstraps in 7 models spanning both families, per-layer $f$ has mean standard deviation between 0.2\% (GPT-2) and 7.0\% (Mamba). The architectural, distributional, and positional effects reported below all sit well above this noise floor.
+
+\subsection{The U-shape on prose}
+
+Figure~\ref{fig:u-curves} plots $f$ against relative depth for six representative attention transformers and four non-attention models, all on prose calibration. The 18 attention transformers fall into three groups by trough depth:
+
+\begin{itemize}
+    \item No trough. GPT-2 (124M), OPT-350M, and Bloom-560m stay at $f \geq 95\%$ across the whole depth.
+    \item Mild trough. GPT-2-medium (355M) and Phi-1.5 dip to 68--85\% before recovering.
+    \item Deep trough. Pythia (all sizes), OPT-125M, SmolLM-135M and SmolLM-360M, SmolLM2-135M, TinyLlama-1.1B, Qwen2.5-0.5B, StableLM-3B, and OLMo-1B dip to $f \leq 45\%$ at mid-network and partially recover toward the readout.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig1_u_curves.pdf}
+\caption{Per-layer $f$ against relative depth on prose. Most attention transformers go high, low, high. Mamba and RWKV stay near 100\% through most layers and drop only at the very end.}
+\label{fig:u-curves}
+\end{figure}
+
+$\mathrm{PR}/H$ falls from roughly 5\% near the embedding to 0.5--1\% within the first one or two layers of every attention transformer and stays low through the rest of the network. The trough is a rotation of an already-low-rank residual manifold and is not an increase in effective dimensionality.
+
+\subsection{The trough is prose-sensitive}
+
+Figure~\ref{fig:heatmap} shows minimum-over-depth $f$ across 18 models (15 attention transformers and 3 non-attention) $\times$ 6 calibration distributions. Prose is the deepest column in most rows. Pythia-160m has prose-trough $f = 16\%$ and code value $f = 83\%$ at the same layer. Across the 10 deep-trough attention transformers in this scan, code, math, multilingual, dialogue, and instruction calibration each lift $f$ at the same layer by 40--90 percentage points relative to prose.
+
+OPT-125m is an exception in the opposite direction. Its trough is deep on prose, code, dialogue, and instruction but not on math or multilingual, which suggests an English-distribution trough that includes code rather than a specifically literary one.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig2_heatmap.pdf}
+\caption{Minimum-over-depth $f$ for 15 attention transformers and 3 non-attention models (rows) and 6 calibration distributions (columns). Prose is the deepest column in most rows.}
+\label{fig:heatmap}
+\end{figure}
+
+\subsection{The trough is often \bos-localized}
+
+Figure~\ref{fig:position} splits $f$ at the trough layer by token-position bucket. In TinyLlama-1.1B, $f = 0\%$ at the BOS position and $f \in [82\%, 99\%]$ at every other position; the entire aggregate trough is one token. SmolLM-135M is a partial version, with $f = 52\%$ at BOS and $f \geq 97\%$ elsewhere. Pythia-160m goes the other way: $f = 97\%$ at BOS, with several non-BOS positions in the 20--50\% range and periodic spikes around positions 5, 9, 11, 13, 15, 24. OPT-125m superposes both effects, with $f = 0\%$ at BOS and a distributed pattern at non-BOS positions. Mamba's cliff layer shows no analogous position structure (uniform 0--5\% across positions).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig3_position.pdf}
+\caption{Per-position $f$ at the trough layer. TinyLlama and SmolLM concentrate the trough at position 0. Pythia-160m spreads it across non-BOS positions with periodic spikes. Mamba's cliff is position-invariant.}
+\label{fig:position}
+\end{figure}
+
+\subsection{Late cliff in Mamba and RWKV}
+
+The three Mamba checkpoints and two RWKV-4 checkpoints exhibit the inverse depth profile (Figure~\ref{fig:u-curves}, right). $f$ stays at 97--100\% through 80--90\% of the depth, then falls monotonically over the last few layers to 0--4\% at the final norm. There is no readout-side recovery. The cliff is data-dependent in a different way from the U-shape. In Mamba-130m on prose, code, dialogue, and instruction calibration the cliff goes to 0--3\%; on math it stops at 46--54\%. State-space and linear-attention models seem to defer the residual-stream rotation to a small terminal region, in line with their per-channel time-evolution doing the main compute.
+
+\subsection{The top trough direction is the sink axis}
+
+At the trough layer of each probed model, the top right singular vector of the prose residual stream carries an extreme share of variance: 94.7\% in Pythia-160m, 99.3\% in OPT-125m, 99.9\% in SmolLM-135M and SmolLM2-135M, and 99.8\% in TinyLlama-1.1B. Projecting this direction through the model's unembedding matrix gives a vocabulary-space readout. Top-loading tokens are rare or junk subwords (e.g.\ \verb|GGGGGGGG|, \verb|Discogs|, \verb|casters|, Cyrillic fragments, byte-fallback artifacts). Bottom-loading tokens are common English function words, punctuation, and whitespace. This is the same fingerprint reported for massive activations (Sun et al., 2024) and attention-sink tokens (Xiao et al., 2024).
+
+Subordinate singular directions sometimes carry interpretable content at much smaller variance shares. The fifth direction of OPT-125m's L2 trough (variance fraction $< 0.1\%$) loads positively on \verb|bat|, \verb|fox|, \verb|bush| and negatively on \verb|unhappy|, \verb|happy|, \verb|satisfied|, which looks like a sentiment-related axis. These directions are dwarfed in variance by the top one.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig4_svd.pdf}
+\caption{Top SVD direction at the trough layer. The top-1 direction carries $\geq 94.7\%$ of variance in five models. Its unembedding projection puts rare junk subwords at the top and common English at the bottom.}
+\label{fig:svd}
+\end{figure}
+
+\subsection{A hard U-prior underperforms}
+
+If the U-shape were the prose-processing circuit, baking axis-aligned compute into the endpoint layers should at minimum not hurt. After 8000 TinyStories steps the validation losses are:
+
+\begin{itemize}
+    \item Baseline (8 layers, $H = 288$, 7.98M non-emb): 2.027 nats.
+    \item U-aware (axis-aligned at layers $\{0, 1, 6, 7\}$, 4.02M non-emb): 2.236 nats.
+    \item Smaller control (8 layers, $H = 200$, 3.85M non-emb): 2.116 nats.
+\end{itemize}
+
+The U-aware variant has 4\% more non-embedding parameters than the smaller control and finishes 0.12 nats worse. A local M1 CPU pilot at char-level (628k baseline) reproduces the ordering: a 283k-parameter U-aware variant loses 0.18 nats to a 347k unconstrained control. Hard-coding axis-alignment at the endpoint layers is harmful at the scales we tested.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig5_train.pdf}
+\caption{TinyStories validation loss against training step. The U-aware variant has more non-embedding parameters than the smaller control and ends 0.12 nats above it.}
+\label{fig:train}
+\end{figure}
+
+\subsection{Top-1 ablation is nearly free}
+
+Table~\ref{tab:ablation} summarizes the SVD-direction ablation. In SmolLM-135M, SmolLM2-135M, and OPT-125m at $K = 1$, projecting out the top trough direction changes loss by at most $\pm 0.05$ nats on prose, code, math, and multilingual text, even though that direction explains 99--99.9\% of trough-layer variance. In SmolLM-135M the BOS-only ablation matches the all-positions ablation to three decimals ($+0.030$ vs.\ $+0.031$ on prose), so the top direction lives at position 0.
+
+\begin{table}[t]
+\centering
+\caption{SVD-direction ablation at the trough layer. $\dLoss$ in nats vs.\ unablated. ``all'' = every position, ``BOS'' = position 0, ``non-BOS'' = positions $\geq 1$.}
+\label{tab:ablation}
+\begin{tabular}{lrlrrrr}
+\toprule
+Model & $K$ & Scope & Prose & Code & Math & Multi \\
+\midrule
+Pythia-160m & 1   & all      & $-0.02$ & $+0.12$ & $+0.07$ & $+0.12$ \\
+Pythia-160m & 25  & non-BOS  & $\mathbf{+0.76}$ & $+0.25$ & $+0.33$ & $+0.58$ \\
+SmolLM-135M & 1   & all      & $+0.031$ & $+0.04$ & $+0.02$ & $+0.02$ \\
+SmolLM-135M & 1   & BOS      & $+0.030$ & $+0.04$ & $+0.02$ & $+0.01$ \\
+SmolLM-135M & 25  & non-BOS  & $-0.03$ & $+0.03$ & $+0.06$ & $+0.03$ \\
+OPT-125m    & 1   & all      & $-0.01$ & $+0.02$ & $+0.02$ & $-0.01$ \\
+OPT-125m    & 25  & non-BOS  & $+0.06$ & $+0.08$ & $+0.11$ & $\mathbf{+0.20}$ \\
+SmolLM2-135M & 25 & non-BOS  & $+0.01$ & $+0.06$ & $+0.02$ & $-0.02$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Higher-$K$ ablation is selective in distributed-trough models}
+
+In Pythia-160m at $K = 25$ on non-\bos\ positions, ablation costs 0.76 nats on prose against 0.25 on code and 0.33 on math, a roughly 3:1 prose selectivity that is not present at $K = 1$. OPT-125m at the same setting peaks on multilingual ($\dLoss = +0.20$) against $+0.06$ on prose. The two BOS-localized models, SmolLM-135M and SmolLM2-135M, show essentially no $K = 25$ effect on non-BOS positions; their trough variance is concentrated in $K = 1$, so larger projections hit a near-zero residual subspace.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/fig6_ablation.pdf}
+\caption{Trough-layer ablation cost. Top-1 is essentially free in BOS-localized models despite its dominant variance share. Larger projections at non-BOS positions cost loss in distributed-trough models, with prose selectivity in Pythia-160m and multilingual selectivity in OPT-125m.}
+\label{fig:ablation}
+\end{figure}
+
+
+\section{Related work}
+
+\textbf{Attention sinks.} Xiao et al.\ (2024) document tokens, often early in the sequence, that absorb attention mass without contributing semantic content, and exploit them in StreamingLLM for long-context inference. Our probe gives a single per-depth curve that predicts where sink geometry sits in any decoder transformer; the BOS-localized models in our scan are the cleanest sink cases, and the distributed-trough models show that the sink can also spread across non-BOS positions.
+
+\textbf{Massive activations.} Sun et al.\ (2024) show that a small number of residual directions dominate activation norms in late layers and are necessary for stable performance. Our SVD result identifies the same dominant direction at the trough layer in five models and, in the BOS-localized cases, shows it can be projected out at near-zero loss cost. The two observations are consistent: the direction that dominates norm is the one the probe picks up, and projecting it out is cheap because no downstream computation reads it.
+
+\textbf{LayerNorm removal and substitution.} Heimersheim et al.\ (2025) and the Dynamic Tanh line of work argue that LayerNorm can be replaced by simpler operations at inference or training time. Our diagnostic measures, layer by layer, where such replacement preserves the input--output map on each channel (high $f$) and where it cannot (low $f$). The deep-trough layers are where naive per-channel replacement loses information.
+
+\textbf{Superposition and sparse autoencoders.} The superposition literature (Elhage et al., 2022) and SAE work (Cunningham et al., 2023; Bricken et al., 2023) model the residual stream as a sparse-feature manifold embedded in the channel basis. Our probe is complementary. It does not name the features. It localizes the depth, calibration distribution, and within-sequence position where the channel basis stops aligning with the residual manifold, so an SAE applied to those layers would have to handle a rotation in addition to whatever sparse code it learns.
+
+
+\section{Discussion}
+
+The simplest reading of the data is the following. Token embeddings begin nearly axis-aligned, so $f$ at $L_0$ is close to 100\%. Early attention layers form a sink, often at the BOS position, and this sink absorbs almost all of the residual stream's variance at the trough layer. Whether the sink stays concentrated at one position or distributes across non-BOS positions is a model-by-model property: TinyLlama-1.1B and SmolLM-135M are cleanly BOS-localized, while Pythia-160m and OPT-125m have a broader distributed pattern. The final norm and unembedding rotate the representation back toward the channel basis for next-token prediction, so $f$ climbs again. Mamba and RWKV have no global pooling mechanism comparable to attention. They do not form a mid-depth sink, and their main residual-stream rotation appears only near the readout.
+
+The U-aware training result is a falsification of a specific claim: that the U-shape is hard-codeable as diagonal compute at the endpoint layers. A diagonal-convolution endpoint layer preserves $f$ but cannot form an attention sink. If the trough is mostly sink geometry, replacing the endpoint attention with diagonal compute removes the machinery that builds the sink, while keeping only the surface geometric signature. We do not test softer regularizers, for example a penalty pulling endpoint $f$ toward 1 without removing attention, and the result above does not speak to them.
+
+The ablation result splits the trough into two pieces. In BOS-localized models the trough is essentially one sink direction: $\geq 99\%$ of variance, $\leq 0.05$ nats loss effect, sitting at position 0. In distributed-trough models the sink coexists with a broader rotated subspace that becomes load-bearing at $K = 25$ on non-BOS positions, with prose selectivity in Pythia-160m and multilingual selectivity in OPT-125m. A low $f$ at the trough layer therefore says the residual manifold has rotated; whether that rotation is a sink, a content-bearing subspace, or both, depends on the model.
+
+
+\section{Limitations}
+
+The calibration sets are short (about 700 tokens per distribution) and the multilingual sample is shallow. No probed model exceeds 3B parameters. Our interventions are local forward-pass projections, so they say nothing about how a model would adapt under fine-tuning with a sink direction removed during training. The training test imposes a hard axis-alignment prior at exactly the endpoint layers; softer regularizers may behave differently and we did not run them. The probe is intentionally low-resolution: it localizes where the channel basis fails, but it does not name what features the rotated subspace encodes.
+
+
+\section{Conclusion}
+
+A short probe of normalization input--output pairs gives a depth-wise curve $f(\ell)$ that is stable across calibration samples ($\sigma < 7\%$ per layer), sensitive to the calibration distribution, and in several models concentrated at the BOS position. Many attention transformers between 70M and 3B parameters show a U-shape on prose. Mamba and RWKV show a late cliff. Two causal tests place the U-shape mostly in attention-sink territory: hard-coded axis-aligned endpoint layers lose 0.12 nats on TinyStories at matched non-embedding parameters, and projecting out the top trough direction costs at most 0.13 nats (and $\leq 0.05$ nats in the BOS-localized models) despite that direction carrying 94.7--99.9\% of trough variance. The $K = 25$ non-BOS result on Pythia-160m points to where to look for content: lower-variance rotated directions in distributed-trough models.
+
+
+\section*{Code and reproducibility}
+
+The probe is about 60 lines of PyTorch on a single \texttt{nn.Module} hook. Runtime is 2--30 seconds per model on an M1 Pro for the 1--3B parameter range. The anonymized repository contains the probe, the per-experiment scripts, the SVD-ablation harness, the TinyStories training runs, and per-run JSON and TSV outputs.
+
+
+\begin{thebibliography}{9}
+
+\bibitem{streamingllm}
+Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, and Mike Lewis.
+Efficient streaming language models with attention sinks.
+\emph{ICLR}, 2024.
+
+\bibitem{massive}
+Mingjie Sun, Xinlei Chen, Zhuang Liu, and J.\ Zico Kolter.
+Massive activations in large language models.
+\emph{COLM}, 2024.
+
+\bibitem{layernorm-removal}
+Stefan Heimersheim et al.
+LayerNorm removal in transformers.
+Preprint, 2025.
+
+\bibitem{superposition}
+Nelson Elhage, Tristan Hume, Catherine Olsson, et al.
+Toy models of superposition.
+Anthropic, 2022.
+
+\bibitem{sae}
+Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, and Lee Sharkey.
+Sparse autoencoders find highly interpretable features in language models.
+Preprint, 2023.
+
+\bibitem{monosemanticity}
+Trenton Bricken, Adly Templeton, Joshua Batson, et al.
+Towards monosemanticity: decomposing language models with dictionary learning.
+Anthropic, 2023.
+
+\bibitem{dyt}
+Biao Zhu et al.
+Transformers without normalization.
+Preprint, 2024.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,33 @@
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24277.72it/s]
+  loaded: 25 norms
+  scanned in 1.1s
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<00:40,  4.85it/s]Loading weights:  93%|█████████▎| 183/197 [00:00<00:00, 726.06it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 627.08it/s]
+  loaded: 25 norms
+  scanned in 0.4s
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:25,  5.79it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 612.08it/s]
+  loaded: 25 norms
+  scanned in 0.5s
+
+=== EleutherAI/pythia-410m ===
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:33,  3.10it/s]Loading weights:  37%|███▋      | 108/292 [00:00<00:00, 320.64it/s]Loading weights:  57%|█████▋    | 166/292 [00:00<00:00, 335.22it/s]Loading weights:  73%|███████▎  | 214/292 [00:00<00:00, 341.92it/s]Loading weights:  88%|████████▊ | 257/292 [00:00<00:00, 279.96it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 282.09it/s]
+  loaded: 49 norms
+  scanned in 1.8s
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4884.97it/s]
+  loaded: 61 norms
+  scanned in 1.6s
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<00:26,  7.57it/s]Loading weights:  11%|█         | 22/201 [00:00<00:02, 83.65it/s]Loading weights:  16%|█▌        | 32/201 [00:00<00:01, 85.35it/s]Loading weights:  20%|██        | 41/201 [00:00<00:01, 83.49it/s]Loading weights:  25%|██▍       | 50/201 [00:00<00:01, 79.90it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 74.88it/s]Loading weights:  33%|███▎      | 67/201 [00:00<00:01, 72.41it/s]Loading weights:  38%|███▊      | 76/201 [00:01<00:01, 69.65it/s]Loading weights:  43%|████▎     | 86/201 [00:01<00:01, 77.31it/s]Loading weights:  47%|████▋     | 94/201 [00:01<00:01, 74.93it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:01, 86.99it/s]Loading weights:  60%|██████    | 121/201 [00:01<00:01, 56.47it/s]Loading weights:  65%|██████▍   | 130/201 [00:01<00:01, 50.34it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 49.06it/s]Loading weights:  74%|███████▎  | 148/201 [00:02<00:00, 55.42it/s]Loading weights:  78%|███████▊  | 157/201 [00:02<00:00, 54.28it/s]Loading weights:  83%|████████▎ | 166/201 [00:02<00:00, 51.47it/s]Loading weights:  87%|████████▋ | 175/201 [00:02<00:00, 50.97it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 51.86it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 50.82it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 62.84it/s]
+  loaded: 45 norms
+  scanned in 5.8s
+
+results: /Users/pedro/Desktop/eml_v2/results/e16_rank_curves.tsv, /Users/pedro/Desktop/eml_v2/results/e16_rank_curves.json

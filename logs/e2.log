@@ -1,0 +1,11 @@
+fname	mlp_train_mse	tierA_best_d	tierA_joint_mse	tierA_test_mse	tierA_form	tierB_d	tierB_test_mse	tierB_top_form
+tanh	2.832e-06	2	2.67e+01	1.96e-02	eml(eml(1, eml(1, 1)),eml(-x, 1)) [d=2]	1	3.19e-03	n3[w=4.4,α=0.02]: eml(1,eml(x, 1)) | n7[w=2.1,α=0.02]: eml(x,eml(1, 1)) | n2[w=2.1,α=0.02]: eml(1,x) | n5[w=1.5,α=0.02]: eml(-x,eml(1, 1))
+sigmoid	5.652e-07	2	8.44e+00	8.72e-02	eml(x,eml(-x, eml(x, 1))) [d=2]	2	2.25e-05	n1[w=2,α=0.02]: eml(x,eml(1, 1)) | n7[w=1.3,α=0.02]: eml(x,eml(1, 1)) | n3[w=1.3,α=0.02]: eml(1,eml(x, 1)) | n5[w=0.1,α=0.02]: eml(-x,eml(1, 1))
+gelu	5.817e-06	3	3.08e+01	1.22e-01	eml(x,eml(1, eml(eml(1, 1), x))) [d=3]	1	6.08e-04	n3[w=80,α=0.02]: eml(1,eml(x, 1)) | n2[w=48,α=0.02]: eml(1,x) | n7[w=44,α=0.02]: eml(x,eml(1, 1)) | n1[w=8.7,α=0.02]: eml(x,eml(1, 1))
+sin	7.639e-07	3	1.49e+01	1.07e-01	eml(eml(-x, eml(eml(-x, 1), eml(1, x))),eml(1, eml(eml(1, 1), eml(x, 1)))) [d=3]	1	8.87e-03	n1[w=21,α=0.02]: eml(x,eml(1, 1)) | n3[w=9.5,α=0.02]: eml(1,eml(x, 1)) | n5[w=8.8,α=0.02]: eml(-x,eml(1, 1)) | n7[w=3,α=0.02]: eml(x,eml(1, 1))
+cos	7.140e-06	3	1.71e+01	4.57e-01	eml(eml(1, eml(eml(1, 1), eml(x, 1))),eml(1, eml(eml(1, 1), eml(x, 1)))) [d=3]	2	1.69e-04	n6[w=75,α=0.02]: eml(x,x) | n1[w=71,α=0.02]: eml(x,eml(1, 1)) | n3[w=28,α=0.02]: eml(1,eml(x, 1)) | n7[w=12,α=0.02]: eml(x,eml(1, 1))
+exp_neg	6.413e-04	3	1.26e+01	1.43e+01	eml(eml(1, eml(eml(1, x), eml(x, 1))),eml(1, eml(eml(1, x), eml(x, x)))) [d=3]	1	2.57e-02	n1[w=80,α=0.02]: eml(x,eml(1, 1)) | n2[w=12,α=0.02]: eml(1,x) | n3[w=8.1,α=0.02]: eml(1,eml(x, 1)) | n6[w=0.48,α=0.02]: eml(x,x)
+x_sq	2.836e-04	3	2.84e+02	8.30e-01	eml(eml(eml(1, eml(1, 1)), eml(eml(1, x), 1)),eml(-x, eml(eml(-x, x), eml(1, 1)))) [d=3]	2	1.86e-04	n1[w=86,α=0.02]: eml(x,eml(1, 1)) | n7[w=27,α=0.02]: eml(x,eml(1, 1)) | n3[w=8.9,α=0.02]: eml(1,eml(x, 1)) | n6[w=0.72,α=0.02]: eml(x,x)
+gauss	1.511e-06	2	4.23e+00	8.24e-02	eml(x,eml(x, eml(-x, 1))) [d=2]	2	6.60e-03	n1[w=9.2,α=0.02]: eml(x,eml(1, 1)) | n3[w=4,α=0.02]: eml(1,eml(x, 1)) | n5[w=0.54,α=0.02]: eml(-x,eml(1, 1)) | n6[w=0.1,α=0.02]: eml(x,x)
+
+results: /Users/pedro/Desktop/eml_v2/results/e2_mlp_teacher.tsv

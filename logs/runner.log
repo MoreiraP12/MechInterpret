@@ -1,0 +1,115 @@
+[Mon May 11 18:07:45 CEST 2026] waiting for E21…
+[Mon May 11 18:21:16 CEST 2026] E21 done. Starting E22…
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5981.01it/s]
+  trough: transformer.h.2.ln_1 (L=2, r²>0.9 = 98.2%)
+  X shape: (343, 768)
+  top-10 singular values: [1507.757080078125, 198.8046875, 183.3994903564453, 124.05584716796875, 119.15916442871094, 114.4952392578125, 108.31475067138672, 104.54368591308594, 100.74970245361328, 96.73066711425781]
+  lm_head shape: (50257, 768)
+/opt/anaconda3/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+[Mon May 11 18:21:21 CEST 2026] E22 done. Starting E23…
+  File "/Users/pedro/Desktop/eml_v2/code/e23_token_position.py", line 197
+    f"{r.get('n_first', 0)}\t{r.get('frac_first', '-') if r.get('frac_first') is None else f'{r[\"frac_first\"]:.3f}'}\t"
+                                                                                                 ^
+SyntaxError: unexpected character after line continuation character
+[Mon May 11 18:21:21 CEST 2026] E23 done. Starting E24…
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11386.28it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.5s
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:52,  2.78it/s]Loading weights:  99%|█████████▊| 146/148 [00:00<00:00, 409.53it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 319.12it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.3s
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<00:44,  4.39it/s]Loading weights:  85%|████████▍ | 167/197 [00:00<00:00, 639.68it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 568.21it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.0s
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5001.01it/s]
+  61 norms; running 10 bootstrap samples…
+  done in 2.7s
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<02:38,  1.26it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:03, 44.20it/s]Loading weights:  22%|██▏       | 44/201 [00:01<00:02, 55.17it/s]Loading weights:  28%|██▊       | 56/201 [00:01<00:02, 55.13it/s]Loading weights:  32%|███▏      | 65/201 [00:01<00:02, 55.31it/s]Loading weights:  36%|███▋      | 73/201 [00:01<00:02, 56.50it/s]Loading weights:  40%|████      | 81/201 [00:01<00:02, 55.87it/s]Loading weights:  44%|████▍     | 88/201 [00:01<00:02, 52.62it/s]Loading weights:  47%|████▋     | 94/201 [00:02<00:02, 49.93it/s]Loading weights:  51%|█████     | 103/201 [00:02<00:01, 51.35it/s]Loading weights:  56%|█████▌    | 112/201 [00:02<00:01, 50.95it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 51.16it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 50.30it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 50.06it/s]Loading weights:  74%|███████▎  | 148/201 [00:03<00:01, 48.08it/s]Loading weights:  78%|███████▊  | 157/201 [00:03<00:00, 52.01it/s]Loading weights:  83%|████████▎ | 167/201 [00:03<00:00, 61.36it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 52.90it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 51.92it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 47.58it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 50.27it/s]
+  45 norms; running 10 bootstrap samples…
+  done in 7.0s
+
+=== state-spaces/mamba-130m-hf ===
+[transformers] The fast path is not available because one of `(selective_state_update, selective_scan_fn, causal_conv1d_fn, causal_conv1d_update, mamba_inner_fn)` is None. Falling back to the sequential implementation of Mamba, as use_mambapy is set to False. To install follow https://github.com/state-spaces/mamba/#installation for mamba-ssm and install the kernels library using `pip install kernels` or https://github.com/Dao-AILab/causal-conv1d for causal-conv1d. For the mamba.py backend, follow https://github.com/alxndrTL/mamba.py.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 5733.35it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 17.6s
+
+=== RWKV/rwkv-4-169m-pile ===
+Loading weights:   0%|          | 0/222 [00:00<?, ?it/s]Loading weights: 100%|██████████| 222/222 [00:00<00:00, 48197.91it/s]
+  26 norms; running 10 bootstrap samples…
+  done in 2.6s
+
+results: /Users/pedro/Desktop/eml_v2/results/e24_bootstrap.tsv, /Users/pedro/Desktop/eml_v2/results/e24_bootstrap.json
+[Mon May 11 18:22:12 CEST 2026] E24 done. Starting E25…
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 8902.29it/s]
+  trough at L3: transformer.h.3.ln_1 (r²>0.9 = 98%)
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  baseline prose: loss=1.444 (304 tokens)
+  baseline code: loss=0.954 (860 tokens)
+  baseline math: loss=0.936 (956 tokens)
+  K=38 keep_axis: prose=1.448 code=1.036 math=0.958
+  K=38 keep_rotated: prose=1.496 code=1.063 math=0.984
+  K=76 keep_axis: prose=1.445 code=1.027 math=0.959
+  K=76 keep_rotated: prose=1.507 code=1.039 math=0.988
+  K=192 keep_axis: prose=1.440 code=1.015 math=0.959
+  K=192 keep_rotated: prose=1.486 code=1.026 math=0.972
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:41,  3.52it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 483.57it/s]
+  trough at L4: gpt_neox.layers.4.input_layernorm (r²>0.9 = 11%)
+  baseline prose: loss=1.607 (304 tokens)
+  baseline code: loss=0.568 (708 tokens)
+  baseline math: loss=0.786 (772 tokens)
+  K=38 keep_axis: prose=1.947 code=1.089 math=1.434
+  K=38 keep_rotated: prose=1.577 code=0.708 math=0.938
+  K=76 keep_axis: prose=1.967 code=1.057 math=1.406
+  K=76 keep_rotated: prose=1.632 code=0.729 math=0.962
+  K=192 keep_axis: prose=1.976 code=0.951 math=1.291
+  K=192 keep_rotated: prose=1.697 code=0.748 math=1.012
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<00:24,  8.10it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 1083.56it/s]
+  trough at L2: model.decoder.layers.2.self_attn_layer_norm (r²>0.9 = 19%)
+  baseline prose: loss=1.426 (312 tokens)
+  baseline code: loss=0.879 (864 tokens)
+  baseline math: loss=1.114 (960 tokens)
+  K=38 keep_axis: prose=1.463 code=0.938 math=1.170
+  K=38 keep_rotated: prose=1.391 code=0.974 math=1.226
+  K=76 keep_axis: prose=1.455 code=0.941 math=1.182
+  K=76 keep_rotated: prose=1.403 code=0.982 math=1.210
+  K=192 keep_axis: prose=1.458 code=0.954 math=1.189
+  K=192 keep_rotated: prose=1.427 code=0.982 math=1.188
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4751.35it/s]
+  trough at L12: model.layers.12.input_layernorm (r²>0.9 = 8%)
+  baseline prose: loss=1.247 (288 tokens)
+  baseline code: loss=0.324 (676 tokens)
+  baseline math: loss=0.599 (980 tokens)
+  K=28 keep_axis: prose=1.239 code=0.341 math=0.629
+  K=28 keep_rotated: prose=1.259 code=0.344 math=0.621
+  K=57 keep_axis: prose=1.238 code=0.336 math=0.627
+  K=57 keep_rotated: prose=1.263 code=0.345 math=0.621
+  K=144 keep_axis: prose=1.237 code=0.336 math=0.626
+  K=144 keep_rotated: prose=1.259 code=0.343 math=0.624
+
+results: /Users/pedro/Desktop/eml_v2/results/e25_intervention.tsv, /Users/pedro/Desktop/eml_v2/results/e25_intervention.json
+[Mon May 11 18:23:35 CEST 2026] All E21-E25 complete.

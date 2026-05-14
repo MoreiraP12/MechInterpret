@@ -1,0 +1,82 @@
+Building depth-4 codebook…
+  1959 entries
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 19141.44it/s]
+  loaded: 25 norms ({'LayerNorm'}), 12 mlps, 12 attns
+  [         LayerNorm] transformer.h.0.ln_1: H=768 r²>0.9 97% strong<0.01 12/12 <0.05 12/12 best=2.11e-03 (13.2s)
+  [         LayerNorm] transformer.h.4.ln_1: H=768 r²>0.9 99% strong<0.01 12/12 <0.05 12/12 best=5.10e-03 (11.9s)
+  [         LayerNorm] transformer.h.8.ln_1: H=768 r²>0.9 99% strong<0.01 12/12 <0.05 12/12 best=3.27e-03 (10.9s)
+  [         LayerNorm] transformer.ln_f: H=768 r²>0.9 100% strong<0.01 0/12 <0.05 12/12 best=1.01e-02 (10.8s)
+  [MLP-out         ] transformer.h.0.mlp: H=768 r²>0.9 0% strong<0.01 0/12 (10.8s)
+  [Attn-out        ] transformer.h.0.attn: H=768 r²>0.9 0% strong<0.01 0/12 (10.9s)
+
+=== distilgpt2 ===
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6193.38it/s]
+  loaded: 13 norms ({'LayerNorm'}), 6 mlps, 6 attns
+  [         LayerNorm] transformer.h.0.ln_1: H=768 r²>0.9 98% strong<0.01 12/12 <0.05 12/12 best=1.95e-03 (11.7s)
+  [         LayerNorm] transformer.h.2.ln_1: H=768 r²>0.9 99% strong<0.01 12/12 <0.05 12/12 best=4.37e-03 (10.4s)
+  [         LayerNorm] transformer.h.4.ln_1: H=768 r²>0.9 99% strong<0.01 12/12 <0.05 12/12 best=3.83e-03 (10.9s)
+  [         LayerNorm] transformer.ln_f: H=768 r²>0.9 99% strong<0.01 0/12 <0.05 12/12 best=1.35e-02 (10.5s)
+  [MLP-out         ] transformer.h.0.mlp: H=768 r²>0.9 0% strong<0.01 0/12 (10.9s)
+  [Attn-out        ] transformer.h.0.attn: H=768 r²>0.9 0% strong<0.01 0/12 (10.7s)
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<00:59,  3.28it/s]Loading weights:  69%|██████▊   | 135/197 [00:00<00:00, 407.15it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 408.85it/s]
+  loaded: 25 norms ({'LayerNorm'}), 12 mlps, 12 attns
+  [         LayerNorm] model.decoder.final_layer_norm: H=768 r²>0.9 100% strong<0.01 2/12 <0.05 12/12 best=6.66e-03 (10.8s)
+  [         LayerNorm] model.decoder.layers.3.final_layer_norm: H=768 r²>0.9 27% strong<0.01 1/12 <0.05 11/12 best=5.39e-03 (10.8s)
+  [         LayerNorm] model.decoder.layers.7.final_layer_norm: H=768 r²>0.9 89% strong<0.01 2/12 <0.05 12/12 best=2.87e-03 (10.9s)
+  [         LayerNorm] model.decoder.layers.11.final_layer_norm: H=768 r²>0.9 99% strong<0.01 4/12 <0.05 12/12 best=6.50e-03 (11.8s)
+  [MLP-out         ] model.decoder.layers.0.fc2: skipped (shape mismatch in=(519, 3072) out=(519, 768))
+
+=== EleutherAI/pythia-70m ===
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 1049.85it/s]
+  loaded: 13 norms ({'LayerNorm'}), 6 mlps, 6 attns
+  [         LayerNorm] gpt_neox.layers.0.input_layernorm: H=512 r²>0.9 100% strong<0.01 12/12 <0.05 12/12 best=1.50e-03 (12.4s)
+  [         LayerNorm] gpt_neox.layers.2.input_layernorm: H=512 r²>0.9 75% strong<0.01 0/12 <0.05 12/12 best=1.51e-02 (10.4s)
+  [         LayerNorm] gpt_neox.layers.4.input_layernorm: H=512 r²>0.9 50% strong<0.01 0/12 <0.05 12/12 best=2.58e-02 (10.4s)
+  [         LayerNorm] gpt_neox.final_layer_norm: H=512 r²>0.9 3% strong<0.01 0/12 <0.05 4/12 best=3.34e-02 (10.6s)
+  [MLP-out         ] gpt_neox.layers.0.mlp: H=512 r²>0.9 0% strong<0.01 0/12 (10.5s)
+  [Attn-out        ] gpt_neox.layers.0.attention: H=512 r²>0.9 0% strong<0.01 0/12 (10.7s)
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:54,  2.70it/s]Loading weights:  99%|█████████▊| 146/148 [00:00<00:00, 405.17it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 314.20it/s]
+  loaded: 25 norms ({'LayerNorm'}), 12 mlps, 12 attns
+  [         LayerNorm] gpt_neox.layers.0.input_layernorm: H=768 r²>0.9 100% strong<0.01 12/12 <0.05 12/12 best=1.92e-03 (12.0s)
+  [         LayerNorm] gpt_neox.layers.4.input_layernorm: H=768 r²>0.9 26% strong<0.01 0/12 <0.05 12/12 best=1.35e-02 (11.1s)
+  [         LayerNorm] gpt_neox.layers.8.input_layernorm: H=768 r²>0.9 56% strong<0.01 0/12 <0.05 12/12 best=1.10e-02 (10.8s)
+  [         LayerNorm] gpt_neox.final_layer_norm: H=768 r²>0.9 0% strong<0.01 0/12 <0.05 1/12 best=3.71e-02 (10.6s)
+  [MLP-out         ] gpt_neox.layers.0.mlp: H=768 r²>0.9 0% strong<0.01 0/12 (11.0s)
+  [Attn-out        ] gpt_neox.layers.0.attention: H=768 r²>0.9 0% strong<0.01 0/12 (10.8s)
+
+=== EleutherAI/pythia-410m ===
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<02:03,  2.35it/s]Loading weights:  34%|███▎      | 98/292 [00:00<00:00, 240.89it/s]Loading weights:  52%|█████▏    | 152/292 [00:00<00:00, 247.21it/s]Loading weights:  66%|██████▌   | 193/292 [00:00<00:00, 252.16it/s]Loading weights:  78%|███████▊  | 228/292 [00:01<00:00, 265.12it/s]Loading weights:  90%|████████▉ | 262/292 [00:01<00:00, 239.91it/s]Loading weights: 100%|█████████▉| 291/292 [00:01<00:00, 228.93it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 218.75it/s]
+  loaded: 49 norms ({'LayerNorm'}), 24 mlps, 24 attns
+  [         LayerNorm] gpt_neox.layers.0.input_layernorm: H=1024 r²>0.9 100% strong<0.01 12/12 <0.05 12/12 best=9.70e-04 (12.9s)
+  [         LayerNorm] gpt_neox.layers.8.input_layernorm: H=1024 r²>0.9 48% strong<0.01 11/12 <0.05 12/12 best=5.07e-03 (11.9s)
+  [         LayerNorm] gpt_neox.layers.16.input_layernorm: H=1024 r²>0.9 61% strong<0.01 7/12 <0.05 12/12 best=7.03e-03 (12.0s)
+  [         LayerNorm] gpt_neox.final_layer_norm: H=1024 r²>0.9 83% strong<0.01 0/12 <0.05 12/12 best=2.42e-02 (13.1s)
+  [MLP-out         ] gpt_neox.layers.0.mlp: H=1024 r²>0.9 0% strong<0.01 0/12 (12.2s)
+  [Attn-out        ] gpt_neox.layers.0.attention: H=1024 r²>0.9 0% strong<0.01 0/12 (12.4s)
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 22260.50it/s]
+  loaded: 61 norms ({'LlamaRMSNorm'}), 30 mlps, 30 attns
+  [      LlamaRMSNorm] model.layers.0.input_layernorm: H=576 r²>0.9 100% strong<0.01 12/12 <0.05 12/12 best=3.42e-03 (11.7s)
+  [      LlamaRMSNorm] model.layers.10.input_layernorm: H=576 r²>0.9 100% strong<0.01 0/12 <0.05 12/12 best=1.10e-02 (11.6s)
+  [      LlamaRMSNorm] model.layers.20.input_layernorm: H=576 r²>0.9 42% strong<0.01 9/12 <0.05 12/12 best=6.80e-03 (10.9s)
+  [      LlamaRMSNorm] model.norm: H=576 r²>0.9 88% strong<0.01 0/12 <0.05 12/12 best=1.97e-02 (11.1s)
+  [MLP-out         ] model.layers.0.mlp: H=576 r²>0.9 0% strong<0.01 0/12 (10.9s)
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:35,  2.10it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:02, 65.82it/s]Loading weights:  22%|██▏       | 45/201 [00:00<00:02, 63.98it/s]Loading weights:  28%|██▊       | 56/201 [00:01<00:02, 64.38it/s]Loading weights:  32%|███▏      | 65/201 [00:01<00:02, 66.99it/s]Loading weights:  37%|███▋      | 74/201 [00:01<00:01, 68.10it/s]Loading weights:  41%|████      | 82/201 [00:01<00:01, 64.92it/s]Loading weights:  45%|████▍     | 90/201 [00:01<00:01, 60.62it/s]Loading weights:  48%|████▊     | 97/201 [00:01<00:01, 56.20it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:01, 54.07it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:01, 58.58it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 57.57it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 59.05it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 58.38it/s]Loading weights:  74%|███████▎  | 148/201 [00:02<00:00, 55.66it/s]Loading weights:  78%|███████▊  | 157/201 [00:02<00:00, 54.84it/s]Loading weights:  83%|████████▎ | 166/201 [00:02<00:00, 53.90it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 51.03it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 50.36it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 48.56it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 56.93it/s]
+  loaded: 45 norms ({'LlamaRMSNorm'}), 22 mlps, 22 attns
+  [      LlamaRMSNorm] model.layers.0.input_layernorm: H=2048 r²>0.9 99% strong<0.01 0/12 <0.05 12/12 best=1.95e-02 (17.3s)
+  [      LlamaRMSNorm] model.layers.7.post_attention_layernorm: H=2048 r²>0.9 70% strong<0.01 12/12 <0.05 12/12 best=3.71e-03 (14.8s)
+  [      LlamaRMSNorm] model.layers.15.input_layernorm: H=2048 r²>0.9 97% strong<0.01 12/12 <0.05 12/12 best=2.50e-03 (15.8s)
+  [      LlamaRMSNorm] model.norm: H=2048 r²>0.9 100% strong<0.01 0/12 <0.05 12/12 best=2.15e-02 (14.5s)
+  [MLP-out         ] model.layers.0.mlp: H=2048 r²>0.9 0% strong<0.01 0/12 (15.0s)
+
+results: /Users/pedro/Desktop/eml_v2/results/e14_arch_scan.tsv, /Users/pedro/Desktop/eml_v2/results/e14_arch_scan.json

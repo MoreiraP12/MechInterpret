@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# LaTeX build artifacts (root only, keep logs/*.log experiment logs)
+/main.aux
+/main.fdb_latexmk
+/main.fls
+/main.log
+/main.out
+/main.synctex.gz

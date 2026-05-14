@@ -1,0 +1,1017 @@
+[
+  {
+    "model": "state-spaces/mamba-130m-hf",
+    "rows": [
+      {
+        "module": "backbone.layers.0.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 0,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 1.0,
+        "participation_ratio_normalized": 0.012873480717341105,
+        "top5_var_frac": 0.4178098142147064
+      },
+      {
+        "module": "backbone.layers.1.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 1,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9934895634651184,
+        "participation_ratio_normalized": 0.04623398184776306,
+        "top5_var_frac": 0.2519548535346985
+      },
+      {
+        "module": "backbone.layers.2.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 2,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9986979365348816,
+        "participation_ratio_normalized": 0.04937399427096049,
+        "top5_var_frac": 0.23583804070949554
+      },
+      {
+        "module": "backbone.layers.3.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 3,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9986979365348816,
+        "participation_ratio_normalized": 0.05074439446131388,
+        "top5_var_frac": 0.2323618233203888
+      },
+      {
+        "module": "backbone.layers.4.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 4,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9986979365348816,
+        "participation_ratio_normalized": 0.05248283843199412,
+        "top5_var_frac": 0.22712711989879608
+      },
+      {
+        "module": "backbone.layers.5.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 5,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9986979365348816,
+        "participation_ratio_normalized": 0.052938212951024376,
+        "top5_var_frac": 0.23085038363933563
+      },
+      {
+        "module": "backbone.layers.6.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 6,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.048762048284212746,
+        "top5_var_frac": 0.2516078054904938
+      },
+      {
+        "module": "backbone.layers.7.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 7,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9739583134651184,
+        "participation_ratio_normalized": 0.04017496854066849,
+        "top5_var_frac": 0.28651392459869385
+      },
+      {
+        "module": "backbone.layers.8.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 8,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.92578125,
+        "participation_ratio_normalized": 0.03690627962350845,
+        "top5_var_frac": 0.2992532253265381
+      },
+      {
+        "module": "backbone.layers.9.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 9,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.90625,
+        "participation_ratio_normalized": 0.034520102043946586,
+        "top5_var_frac": 0.3067881464958191
+      },
+      {
+        "module": "backbone.layers.10.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 10,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.8854166865348816,
+        "participation_ratio_normalized": 0.03288441648085912,
+        "top5_var_frac": 0.31691277027130127
+      },
+      {
+        "module": "backbone.layers.11.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 11,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9296875,
+        "participation_ratio_normalized": 0.03523898869752884,
+        "top5_var_frac": 0.3132702112197876
+      },
+      {
+        "module": "backbone.layers.12.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 12,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9934895634651184,
+        "participation_ratio_normalized": 0.041342037419478096,
+        "top5_var_frac": 0.2880745232105255
+      },
+      {
+        "module": "backbone.layers.13.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 13,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.04002388815085093,
+        "top5_var_frac": 0.29589518904685974
+      },
+      {
+        "module": "backbone.layers.14.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 14,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9986979365348816,
+        "participation_ratio_normalized": 0.042448838551839195,
+        "top5_var_frac": 0.2925885021686554
+      },
+      {
+        "module": "backbone.layers.15.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 15,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.037976192931334175,
+        "top5_var_frac": 0.32020631432533264
+      },
+      {
+        "module": "backbone.layers.16.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 16,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.04195867975552877,
+        "top5_var_frac": 0.3054080903530121
+      },
+      {
+        "module": "backbone.layers.17.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 17,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.04328793287277222,
+        "top5_var_frac": 0.2993833124637604
+      },
+      {
+        "module": "backbone.layers.18.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 18,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.04870450496673584,
+        "top5_var_frac": 0.2835554778575897
+      },
+      {
+        "module": "backbone.layers.19.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 19,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.04356848696867625,
+        "top5_var_frac": 0.30382728576660156
+      },
+      {
+        "module": "backbone.layers.20.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 20,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.0392224391301473,
+        "top5_var_frac": 0.3246341347694397
+      },
+      {
+        "module": "backbone.layers.21.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 21,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.1236979141831398,
+        "participation_ratio_normalized": 0.025738783180713654,
+        "top5_var_frac": 0.403293639421463
+      },
+      {
+        "module": "backbone.layers.22.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 22,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.0052083334885537624,
+        "participation_ratio_normalized": 0.013465198377768198,
+        "top5_var_frac": 0.501087486743927
+      },
+      {
+        "module": "backbone.layers.23.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 23,
+        "position": "model_final",
+        "H": 768,
+        "frac_r2_0_9": 0.0026041667442768812,
+        "participation_ratio_normalized": 0.00928258274992307,
+        "top5_var_frac": 0.616310715675354
+      },
+      {
+        "module": "backbone.norm_f",
+        "module_kind": "MambaRMSNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.0,
+        "participation_ratio_normalized": 0.0072318023691574735,
+        "top5_var_frac": 0.7798054814338684
+      }
+    ]
+  },
+  {
+    "model": "state-spaces/mamba-370m-hf",
+    "rows": [
+      {
+        "module": "backbone.layers.0.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 0,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 1.0,
+        "participation_ratio_normalized": 0.00868800189346075,
+        "top5_var_frac": 0.4270188510417938
+      },
+      {
+        "module": "backbone.layers.1.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 1,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9951171875,
+        "participation_ratio_normalized": 0.03406761586666107,
+        "top5_var_frac": 0.2613486349582672
+      },
+      {
+        "module": "backbone.layers.2.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 2,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.036317676305770874,
+        "top5_var_frac": 0.25127527117729187
+      },
+      {
+        "module": "backbone.layers.3.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 3,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.998046875,
+        "participation_ratio_normalized": 0.03733010217547417,
+        "top5_var_frac": 0.24473708868026733
+      },
+      {
+        "module": "backbone.layers.4.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 4,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03859966620802879,
+        "top5_var_frac": 0.23778454959392548
+      },
+      {
+        "module": "backbone.layers.5.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 5,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03892291709780693,
+        "top5_var_frac": 0.2378241866827011
+      },
+      {
+        "module": "backbone.layers.6.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 6,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.039304833859205246,
+        "top5_var_frac": 0.23983508348464966
+      },
+      {
+        "module": "backbone.layers.7.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 7,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03960719704627991,
+        "top5_var_frac": 0.23980318009853363
+      },
+      {
+        "module": "backbone.layers.8.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 8,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03875444084405899,
+        "top5_var_frac": 0.24621601402759552
+      },
+      {
+        "module": "backbone.layers.9.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 9,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03981122002005577,
+        "top5_var_frac": 0.2396364063024521
+      },
+      {
+        "module": "backbone.layers.10.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 10,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.04052864760160446,
+        "top5_var_frac": 0.2370975762605667
+      },
+      {
+        "module": "backbone.layers.11.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 11,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.040680382400751114,
+        "top5_var_frac": 0.2329925000667572
+      },
+      {
+        "module": "backbone.layers.12.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 12,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03932897746562958,
+        "top5_var_frac": 0.2406657636165619
+      },
+      {
+        "module": "backbone.layers.13.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 13,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.03940122574567795,
+        "top5_var_frac": 0.2420482039451599
+      },
+      {
+        "module": "backbone.layers.14.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 14,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.038840457797050476,
+        "top5_var_frac": 0.24714766442775726
+      },
+      {
+        "module": "backbone.layers.15.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 15,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.038964781910181046,
+        "top5_var_frac": 0.24804595112800598
+      },
+      {
+        "module": "backbone.layers.16.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 16,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.998046875,
+        "participation_ratio_normalized": 0.03873709216713905,
+        "top5_var_frac": 0.2496027797460556
+      },
+      {
+        "module": "backbone.layers.17.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 17,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.0372033454477787,
+        "top5_var_frac": 0.2604562044143677
+      },
+      {
+        "module": "backbone.layers.18.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 18,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.994140625,
+        "participation_ratio_normalized": 0.03517860919237137,
+        "top5_var_frac": 0.269721657037735
+      },
+      {
+        "module": "backbone.layers.19.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 19,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9951171875,
+        "participation_ratio_normalized": 0.03345215693116188,
+        "top5_var_frac": 0.2775167226791382
+      },
+      {
+        "module": "backbone.layers.20.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 20,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.03428375720977783,
+        "top5_var_frac": 0.27023178339004517
+      },
+      {
+        "module": "backbone.layers.21.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 21,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.03376717120409012,
+        "top5_var_frac": 0.2733124792575836
+      },
+      {
+        "module": "backbone.layers.22.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 22,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.032257676124572754,
+        "top5_var_frac": 0.28397321701049805
+      },
+      {
+        "module": "backbone.layers.23.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 23,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.986328125,
+        "participation_ratio_normalized": 0.03249501436948776,
+        "top5_var_frac": 0.2824750244617462
+      },
+      {
+        "module": "backbone.layers.24.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 24,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9912109375,
+        "participation_ratio_normalized": 0.033054642379283905,
+        "top5_var_frac": 0.2822258174419403
+      },
+      {
+        "module": "backbone.layers.25.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 25,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.035013679414987564,
+        "top5_var_frac": 0.2742919921875
+      },
+      {
+        "module": "backbone.layers.26.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 26,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.03196639567613602,
+        "top5_var_frac": 0.28967610001564026
+      },
+      {
+        "module": "backbone.layers.27.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 27,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9951171875,
+        "participation_ratio_normalized": 0.03267621248960495,
+        "top5_var_frac": 0.286842405796051
+      },
+      {
+        "module": "backbone.layers.28.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 28,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.031027527526021004,
+        "top5_var_frac": 0.2983909845352173
+      },
+      {
+        "module": "backbone.layers.29.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 29,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9970703125,
+        "participation_ratio_normalized": 0.02876010723412037,
+        "top5_var_frac": 0.3079717755317688
+      },
+      {
+        "module": "backbone.layers.30.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 30,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.998046875,
+        "participation_ratio_normalized": 0.029920145869255066,
+        "top5_var_frac": 0.3003678321838379
+      },
+      {
+        "module": "backbone.layers.31.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 31,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.02858128771185875,
+        "top5_var_frac": 0.317719042301178
+      },
+      {
+        "module": "backbone.layers.32.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 32,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.030840042978525162,
+        "top5_var_frac": 0.30862483382225037
+      },
+      {
+        "module": "backbone.layers.33.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 33,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.030894529074430466,
+        "top5_var_frac": 0.3104925751686096
+      },
+      {
+        "module": "backbone.layers.34.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 34,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9990234375,
+        "participation_ratio_normalized": 0.02875375561416149,
+        "top5_var_frac": 0.32829102873802185
+      },
+      {
+        "module": "backbone.layers.35.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 35,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.998046875,
+        "participation_ratio_normalized": 0.033762283623218536,
+        "top5_var_frac": 0.3026411831378937
+      },
+      {
+        "module": "backbone.layers.36.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 36,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.03204698860645294,
+        "top5_var_frac": 0.31305739283561707
+      },
+      {
+        "module": "backbone.layers.37.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 37,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.994140625,
+        "participation_ratio_normalized": 0.032030027359724045,
+        "top5_var_frac": 0.31202957034111023
+      },
+      {
+        "module": "backbone.layers.38.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 38,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.031012549996376038,
+        "top5_var_frac": 0.3207470774650574
+      },
+      {
+        "module": "backbone.layers.39.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 39,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.028895948082208633,
+        "top5_var_frac": 0.33362600207328796
+      },
+      {
+        "module": "backbone.layers.40.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 40,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.7939453125,
+        "participation_ratio_normalized": 0.02407575584948063,
+        "top5_var_frac": 0.3622997999191284
+      },
+      {
+        "module": "backbone.layers.41.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 41,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.2607421875,
+        "participation_ratio_normalized": 0.016775263473391533,
+        "top5_var_frac": 0.42579880356788635
+      },
+      {
+        "module": "backbone.layers.42.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 42,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.140625,
+        "participation_ratio_normalized": 0.015680842101573944,
+        "top5_var_frac": 0.430948406457901
+      },
+      {
+        "module": "backbone.layers.43.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 43,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.0498046875,
+        "participation_ratio_normalized": 0.013394886627793312,
+        "top5_var_frac": 0.45520126819610596
+      },
+      {
+        "module": "backbone.layers.44.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 44,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.017578125,
+        "participation_ratio_normalized": 0.011104145087301731,
+        "top5_var_frac": 0.4805781841278076
+      },
+      {
+        "module": "backbone.layers.45.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 45,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.005859375,
+        "participation_ratio_normalized": 0.009848261252045631,
+        "top5_var_frac": 0.4952540099620819
+      },
+      {
+        "module": "backbone.layers.46.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 46,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.0078125,
+        "participation_ratio_normalized": 0.009487118571996689,
+        "top5_var_frac": 0.5508639812469482
+      },
+      {
+        "module": "backbone.layers.47.norm",
+        "module_kind": "MambaRMSNorm",
+        "layer": 47,
+        "position": "model_final",
+        "H": 1024,
+        "frac_r2_0_9": 0.001953125,
+        "participation_ratio_normalized": 0.006621700711548328,
+        "top5_var_frac": 0.6790231466293335
+      },
+      {
+        "module": "backbone.norm_f",
+        "module_kind": "MambaRMSNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 1024,
+        "frac_r2_0_9": 0.001953125,
+        "participation_ratio_normalized": 0.00564681738615036,
+        "top5_var_frac": 0.720928430557251
+      }
+    ]
+  },
+  {
+    "model": "RWKV/rwkv-4-169m-pile",
+    "rows": [
+      {
+        "module": "rwkv.blocks.0.pre_ln",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 1.0,
+        "participation_ratio_normalized": 0.03519699474175771,
+        "top5_var_frac": 0.29607948660850525
+      },
+      {
+        "module": "rwkv.blocks.0.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 1.0,
+        "participation_ratio_normalized": 0.03352533280849457,
+        "top5_var_frac": 0.30026495456695557
+      },
+      {
+        "module": "rwkv.blocks.0.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9934895634651184,
+        "participation_ratio_normalized": 0.04108380526304245,
+        "top5_var_frac": 0.28040066361427307
+      },
+      {
+        "module": "rwkv.blocks.1.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9830729365348816,
+        "participation_ratio_normalized": 0.029689361651738484,
+        "top5_var_frac": 0.31715065240859985
+      },
+      {
+        "module": "rwkv.blocks.1.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9869791865348816,
+        "participation_ratio_normalized": 0.023660898208618164,
+        "top5_var_frac": 0.34452733397483826
+      },
+      {
+        "module": "rwkv.blocks.2.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9895833134651184,
+        "participation_ratio_normalized": 0.019251521676778793,
+        "top5_var_frac": 0.3717121183872223
+      },
+      {
+        "module": "rwkv.blocks.2.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9752604365348816,
+        "participation_ratio_normalized": 0.013686694204807281,
+        "top5_var_frac": 0.41804882884025574
+      },
+      {
+        "module": "rwkv.blocks.3.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.013811608155568441,
+        "top5_var_frac": 0.42174696922302246
+      },
+      {
+        "module": "rwkv.blocks.3.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9895833134651184,
+        "participation_ratio_normalized": 0.012665449331204096,
+        "top5_var_frac": 0.4372372627258301
+      },
+      {
+        "module": "rwkv.blocks.4.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.012116894125938416,
+        "top5_var_frac": 0.44977203011512756
+      },
+      {
+        "module": "rwkv.blocks.4.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9635416865348816,
+        "participation_ratio_normalized": 0.00738211286564668,
+        "top5_var_frac": 0.5342861413955688
+      },
+      {
+        "module": "rwkv.blocks.5.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9973958134651184,
+        "participation_ratio_normalized": 0.008597976217667261,
+        "top5_var_frac": 0.5076063275337219
+      },
+      {
+        "module": "rwkv.blocks.5.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9817708134651184,
+        "participation_ratio_normalized": 0.007000289236505826,
+        "top5_var_frac": 0.555776834487915
+      },
+      {
+        "module": "rwkv.blocks.6.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.99609375,
+        "participation_ratio_normalized": 0.008537625893950462,
+        "top5_var_frac": 0.5225462317466736
+      },
+      {
+        "module": "rwkv.blocks.6.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9752604365348816,
+        "participation_ratio_normalized": 0.006075908740361531,
+        "top5_var_frac": 0.5935476422309875
+      },
+      {
+        "module": "rwkv.blocks.7.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9934895634651184,
+        "participation_ratio_normalized": 0.007286420091986656,
+        "top5_var_frac": 0.5585185289382935
+      },
+      {
+        "module": "rwkv.blocks.7.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.006928062066435814,
+        "top5_var_frac": 0.5683411359786987
+      },
+      {
+        "module": "rwkv.blocks.8.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9921875,
+        "participation_ratio_normalized": 0.007967730984091759,
+        "top5_var_frac": 0.5453693270683289
+      },
+      {
+        "module": "rwkv.blocks.8.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9895833134651184,
+        "participation_ratio_normalized": 0.007321558892726898,
+        "top5_var_frac": 0.5605590343475342
+      },
+      {
+        "module": "rwkv.blocks.9.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9856770634651184,
+        "participation_ratio_normalized": 0.007096420352657636,
+        "top5_var_frac": 0.5673887729644775
+      },
+      {
+        "module": "rwkv.blocks.9.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9622395634651184,
+        "participation_ratio_normalized": 0.004945761213699977,
+        "top5_var_frac": 0.6353622674942017
+      },
+      {
+        "module": "rwkv.blocks.10.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9739583134651184,
+        "participation_ratio_normalized": 0.005025835707783699,
+        "top5_var_frac": 0.6343551278114319
+      },
+      {
+        "module": "rwkv.blocks.10.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.8997395634651184,
+        "participation_ratio_normalized": 0.003707455781598886,
+        "top5_var_frac": 0.7043371796607971
+      },
+      {
+        "module": "rwkv.blocks.11.ln1",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.9674479365348816,
+        "participation_ratio_normalized": 0.005291609714428584,
+        "top5_var_frac": 0.6404072642326355
+      },
+      {
+        "module": "rwkv.blocks.11.ln2",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.4557291567325592,
+        "participation_ratio_normalized": 0.0028888750821352005,
+        "top5_var_frac": 0.7744311094284058
+      },
+      {
+        "module": "rwkv.ln_out",
+        "module_kind": "LayerNorm",
+        "layer": -1,
+        "position": "other",
+        "H": 768,
+        "frac_r2_0_9": 0.0052083334885537624,
+        "participation_ratio_normalized": 0.0020981494647761187,
+        "top5_var_frac": 0.8695876598358154
+      }
+    ]
+  }
+]

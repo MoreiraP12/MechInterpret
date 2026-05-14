@@ -1,0 +1,39 @@
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11386.28it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.5s
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:52,  2.78it/s]Loading weights:  99%|█████████▊| 146/148 [00:00<00:00, 409.53it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 319.12it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.3s
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<00:44,  4.39it/s]Loading weights:  85%|████████▍ | 167/197 [00:00<00:00, 639.68it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 568.21it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 1.0s
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 5001.01it/s]
+  61 norms; running 10 bootstrap samples…
+  done in 2.7s
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<02:38,  1.26it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:03, 44.20it/s]Loading weights:  22%|██▏       | 44/201 [00:01<00:02, 55.17it/s]Loading weights:  28%|██▊       | 56/201 [00:01<00:02, 55.13it/s]Loading weights:  32%|███▏      | 65/201 [00:01<00:02, 55.31it/s]Loading weights:  36%|███▋      | 73/201 [00:01<00:02, 56.50it/s]Loading weights:  40%|████      | 81/201 [00:01<00:02, 55.87it/s]Loading weights:  44%|████▍     | 88/201 [00:01<00:02, 52.62it/s]Loading weights:  47%|████▋     | 94/201 [00:02<00:02, 49.93it/s]Loading weights:  51%|█████     | 103/201 [00:02<00:01, 51.35it/s]Loading weights:  56%|█████▌    | 112/201 [00:02<00:01, 50.95it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 51.16it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 50.30it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 50.06it/s]Loading weights:  74%|███████▎  | 148/201 [00:03<00:01, 48.08it/s]Loading weights:  78%|███████▊  | 157/201 [00:03<00:00, 52.01it/s]Loading weights:  83%|████████▎ | 167/201 [00:03<00:00, 61.36it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 52.90it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 51.92it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 47.58it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 50.27it/s]
+  45 norms; running 10 bootstrap samples…
+  done in 7.0s
+
+=== state-spaces/mamba-130m-hf ===
+[transformers] The fast path is not available because one of `(selective_state_update, selective_scan_fn, causal_conv1d_fn, causal_conv1d_update, mamba_inner_fn)` is None. Falling back to the sequential implementation of Mamba, as use_mambapy is set to False. To install follow https://github.com/state-spaces/mamba/#installation for mamba-ssm and install the kernels library using `pip install kernels` or https://github.com/Dao-AILab/causal-conv1d for causal-conv1d. For the mamba.py backend, follow https://github.com/alxndrTL/mamba.py.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 5733.35it/s]
+  25 norms; running 10 bootstrap samples…
+  done in 17.6s
+
+=== RWKV/rwkv-4-169m-pile ===
+Loading weights:   0%|          | 0/222 [00:00<?, ?it/s]Loading weights: 100%|██████████| 222/222 [00:00<00:00, 48197.91it/s]
+  26 norms; running 10 bootstrap samples…
+  done in 2.6s
+
+results: /Users/pedro/Desktop/eml_v2/results/e24_bootstrap.tsv, /Users/pedro/Desktop/eml_v2/results/e24_bootstrap.json

@@ -1,0 +1,10 @@
+probe_kind	layer	n_dims	test_mse_min	median	max	n_below_0.01
+mlp_pre_post	L0	128	2.43e-04	1.13e-01	9.09e-01	19/128
+mlp_pre_post	L6	128	1.71e-03	7.44e-02	1.72e+00	26/128
+mlp_pre_post	L11	128	7.23e-04	4.95e-02	1.01e+00	18/128
+residual_random	L0.ln_1	32	7.79e-02	1.67e-01	3.45e-01	0/32
+residual_random	L6.ln_1	32	5.33e-02	1.14e-01	3.16e-01	0/32
+residual_random	L11.ln_1	32	5.67e-02	1.42e-01	4.63e-01	0/32
+residual_pca	L0.ln_1	16	8.52e-03	3.23e-02	1.89e-01	2/16
+residual_pca	L6.ln_1	16	1.22e-02	6.02e-02	1.09e-01	0/16
+residual_pca	L11.ln_1	16	1.30e-02	4.50e-02	9.77e-02	0/16

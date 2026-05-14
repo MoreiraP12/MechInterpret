@@ -1,0 +1,148 @@
+loading TinyStories…
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Token indices sequence length is longer than the specified maximum sequence length for this model (1106 > 1024). Running this sequence through the model will result in indexing errors
+  train: 8000000 tokens, val: 200000 tokens, vocab: 50257
+
+=== baseline ===
+  total params: 22,513,248 (non-emb: 7,983,936)
+  step     0/8000: train=10.9113 val=10.9123 lr=0.00000 1708 tok/s, ETA 28767s
+  step   200/8000: train=4.1950 val=4.1872 lr=0.00050 12160 tok/s, ETA 3940s
+  step   400/8000: train=3.4754 val=3.4708 lr=0.00050 11646 tok/s, ETA 4009s
+  step   600/8000: train=3.2518 val=3.1960 lr=0.00050 11513 tok/s, ETA 3949s
+  step   800/8000: train=3.0713 val=2.9741 lr=0.00049 11427 tok/s, ETA 3871s
+  step  1000/8000: train=2.7457 val=2.8308 lr=0.00049 11390 tok/s, ETA 3775s
+  step  1200/8000: train=2.7471 val=2.7215 lr=0.00048 11370 tok/s, ETA 3674s
+  step  1400/8000: train=2.5234 val=2.6599 lr=0.00047 11357 tok/s, ETA 3570s
+  step  1600/8000: train=2.5007 val=2.5502 lr=0.00046 11342 tok/s, ETA 3466s
+  step  1800/8000: train=2.3876 val=2.5143 lr=0.00045 11325 tok/s, ETA 3363s
+  step  2000/8000: train=2.3236 val=2.4469 lr=0.00044 11312 tok/s, ETA 3258s
+  step  2200/8000: train=2.3921 val=2.3868 lr=0.00042 11301 tok/s, ETA 3153s
+  step  2400/8000: train=2.4128 val=2.4066 lr=0.00041 11291 tok/s, ETA 3047s
+  step  2600/8000: train=2.2238 val=2.3527 lr=0.00039 11283 tok/s, ETA 2940s
+  step  2800/8000: train=2.2195 val=2.3207 lr=0.00038 11275 tok/s, ETA 2833s
+  step  3000/8000: train=2.2074 val=2.3001 lr=0.00036 11269 tok/s, ETA 2726s
+  step  3200/8000: train=2.1670 val=2.2585 lr=0.00034 11263 tok/s, ETA 2618s
+  step  3400/8000: train=2.0072 val=2.2173 lr=0.00032 11258 tok/s, ETA 2510s
+  step  3600/8000: train=2.1079 val=2.2128 lr=0.00030 11253 tok/s, ETA 2402s
+  step  3800/8000: train=2.1759 val=2.1916 lr=0.00028 11249 tok/s, ETA 2293s
+  step  4000/8000: train=2.1026 val=2.2035 lr=0.00026 11244 tok/s, ETA 2185s
+  step  4200/8000: train=2.1362 val=2.1489 lr=0.00024 11240 tok/s, ETA 2077s
+  step  4400/8000: train=2.0307 val=2.1388 lr=0.00022 11238 tok/s, ETA 1968s
+  step  4600/8000: train=1.9481 val=2.1534 lr=0.00020 11235 tok/s, ETA 1859s
+  step  4800/8000: train=1.9252 val=2.1051 lr=0.00018 11233 tok/s, ETA 1750s
+  step  5000/8000: train=1.9495 val=2.1306 lr=0.00016 11230 tok/s, ETA 1641s
+  step  5200/8000: train=2.0423 val=2.0735 lr=0.00014 11228 tok/s, ETA 1532s
+  step  5400/8000: train=1.8939 val=2.0853 lr=0.00013 11225 tok/s, ETA 1423s
+  step  5600/8000: train=1.9390 val=2.0703 lr=0.00011 11223 tok/s, ETA 1313s
+  step  5800/8000: train=1.7891 val=2.0689 lr=0.00009 11221 tok/s, ETA 1204s
+  step  6000/8000: train=1.9479 val=2.0739 lr=0.00008 11220 tok/s, ETA 1095s
+  step  6200/8000: train=1.8551 val=2.0704 lr=0.00006 11219 tok/s, ETA 985s
+  step  6400/8000: train=1.9293 val=2.0180 lr=0.00005 11219 tok/s, ETA 876s
+  step  6600/8000: train=1.9506 val=2.0631 lr=0.00004 11218 tok/s, ETA 766s
+  step  6800/8000: train=1.8984 val=2.0196 lr=0.00003 11217 tok/s, ETA 657s
+  step  7000/8000: train=1.8540 val=2.0042 lr=0.00002 11217 tok/s, ETA 547s
+  step  7200/8000: train=1.9255 val=2.0197 lr=0.00001 11217 tok/s, ETA 438s
+  step  7400/8000: train=1.8387 val=2.0282 lr=0.00001 11217 tok/s, ETA 328s
+  step  7600/8000: train=1.7521 val=2.0191 lr=0.00000 11217 tok/s, ETA 219s
+  step  7800/8000: train=1.8713 val=2.0239 lr=0.00000 11218 tok/s, ETA 109s
+  step  7999/8000: train=1.9773 val=2.0150 lr=0.00000 11218 tok/s, ETA 0s
+  final val loss: 2.0265 (4391s training)
+
+=== uaware ===
+  total params: 18,551,520 (non-emb: 4,022,208)
+  step     0/8000: train=10.6096 val=10.6240 lr=0.00000 1728 tok/s, ETA 28440s
+  step   200/8000: train=5.9029 val=5.8566 lr=0.00050 12923 tok/s, ETA 3708s
+  step   400/8000: train=4.4333 val=4.5132 lr=0.00050 13121 tok/s, ETA 3558s
+  step   600/8000: train=3.9198 val=3.7334 lr=0.00050 13165 tok/s, ETA 3453s
+  step   800/8000: train=3.4683 val=3.4361 lr=0.00049 13171 tok/s, ETA 3358s
+  step  1000/8000: train=3.1476 val=3.2240 lr=0.00049 13173 tok/s, ETA 3264s
+  step  1200/8000: train=3.0220 val=3.1106 lr=0.00048 13175 tok/s, ETA 3171s
+  step  1400/8000: train=3.0931 val=3.0303 lr=0.00047 13175 tok/s, ETA 3077s
+  step  1600/8000: train=2.7585 val=2.8872 lr=0.00046 13175 tok/s, ETA 2984s
+  step  1800/8000: train=2.6897 val=2.7961 lr=0.00045 13175 tok/s, ETA 2891s
+  step  2000/8000: train=2.5892 val=2.7131 lr=0.00044 13174 tok/s, ETA 2798s
+  step  2200/8000: train=2.6426 val=2.6869 lr=0.00042 13172 tok/s, ETA 2705s
+  step  2400/8000: train=2.3111 val=2.6378 lr=0.00041 13170 tok/s, ETA 2612s
+  step  2600/8000: train=2.3207 val=2.6022 lr=0.00039 13169 tok/s, ETA 2519s
+  step  2800/8000: train=2.3696 val=2.5295 lr=0.00038 13169 tok/s, ETA 2426s
+  step  3000/8000: train=2.2972 val=2.5245 lr=0.00036 13168 tok/s, ETA 2332s
+  step  3200/8000: train=2.4920 val=2.5058 lr=0.00034 13168 tok/s, ETA 2239s
+  step  3400/8000: train=2.3462 val=2.4672 lr=0.00032 13167 tok/s, ETA 2146s
+  step  3600/8000: train=2.2803 val=2.4062 lr=0.00030 13166 tok/s, ETA 2053s
+  step  3800/8000: train=2.2627 val=2.3857 lr=0.00028 13167 tok/s, ETA 1959s
+  step  4000/8000: train=2.2692 val=2.3849 lr=0.00026 13167 tok/s, ETA 1866s
+  step  4200/8000: train=2.3364 val=2.3589 lr=0.00024 13167 tok/s, ETA 1773s
+  step  4400/8000: train=2.2605 val=2.3396 lr=0.00022 13167 tok/s, ETA 1679s
+  step  4600/8000: train=2.2199 val=2.3371 lr=0.00020 13167 tok/s, ETA 1586s
+  step  4800/8000: train=2.1326 val=2.2999 lr=0.00018 13167 tok/s, ETA 1493s
+  step  5000/8000: train=2.2592 val=2.2967 lr=0.00016 13167 tok/s, ETA 1399s
+  step  5200/8000: train=2.0691 val=2.2857 lr=0.00014 13168 tok/s, ETA 1306s
+  step  5400/8000: train=2.2106 val=2.2683 lr=0.00013 13168 tok/s, ETA 1213s
+  step  5600/8000: train=2.1839 val=2.2957 lr=0.00011 13169 tok/s, ETA 1119s
+  step  5800/8000: train=2.0452 val=2.2624 lr=0.00009 13169 tok/s, ETA 1026s
+  step  6000/8000: train=2.2000 val=2.1945 lr=0.00008 13169 tok/s, ETA 933s
+  step  6200/8000: train=2.0081 val=2.2427 lr=0.00006 13169 tok/s, ETA 839s
+  step  6400/8000: train=2.1548 val=2.2588 lr=0.00005 13170 tok/s, ETA 746s
+  step  6600/8000: train=2.0479 val=2.2523 lr=0.00004 13171 tok/s, ETA 653s
+  step  6800/8000: train=2.0913 val=2.2162 lr=0.00003 13171 tok/s, ETA 559s
+  step  7000/8000: train=1.9495 val=2.2154 lr=0.00002 13172 tok/s, ETA 466s
+  step  7200/8000: train=1.9906 val=2.1715 lr=0.00001 13173 tok/s, ETA 373s
+  step  7400/8000: train=2.0362 val=2.2522 lr=0.00001 13173 tok/s, ETA 279s
+  step  7600/8000: train=2.0954 val=2.1977 lr=0.00000 13174 tok/s, ETA 186s
+  step  7800/8000: train=2.1607 val=2.2196 lr=0.00000 13174 tok/s, ETA 93s
+  step  7999/8000: train=2.0942 val=2.1991 lr=0.00000 13175 tok/s, ETA 0s
+  final val loss: 2.2355 (3739s training)
+
+=== smaller ===
+  total params: 13,944,600 (non-emb: 3,854,800)
+  step     0/8000: train=10.8421 val=10.8470 lr=0.00000 2002 tok/s, ETA 24546s
+  step   200/8000: train=4.5478 val=4.4878 lr=0.00050 14863 tok/s, ETA 3224s
+  step   400/8000: train=3.7927 val=3.7191 lr=0.00050 15045 tok/s, ETA 3103s
+  step   600/8000: train=3.4741 val=3.4019 lr=0.00050 15088 tok/s, ETA 3013s
+  step   800/8000: train=3.1621 val=3.1631 lr=0.00049 15118 tok/s, ETA 2926s
+  step  1000/8000: train=3.0519 val=3.0398 lr=0.00049 15142 tok/s, ETA 2840s
+  step  1200/8000: train=2.8839 val=2.8972 lr=0.00048 15160 tok/s, ETA 2755s
+  step  1400/8000: train=2.8507 val=2.7947 lr=0.00047 15163 tok/s, ETA 2674s
+  step  1600/8000: train=2.6765 val=2.7433 lr=0.00046 15163 tok/s, ETA 2593s
+  step  1800/8000: train=2.5919 val=2.6747 lr=0.00045 15168 tok/s, ETA 2511s
+  step  2000/8000: train=2.5026 val=2.6246 lr=0.00044 15175 tok/s, ETA 2429s
+  step  2200/8000: train=2.4458 val=2.5427 lr=0.00042 15180 tok/s, ETA 2347s
+  step  2400/8000: train=2.4677 val=2.4784 lr=0.00041 15185 tok/s, ETA 2265s
+  step  2600/8000: train=2.4790 val=2.5269 lr=0.00039 15185 tok/s, ETA 2185s
+  step  2800/8000: train=2.4154 val=2.4554 lr=0.00038 15181 tok/s, ETA 2104s
+  step  3000/8000: train=2.3282 val=2.4141 lr=0.00036 15177 tok/s, ETA 2024s
+  step  3200/8000: train=2.0603 val=2.4003 lr=0.00034 15177 tok/s, ETA 1943s
+  step  3400/8000: train=2.2628 val=2.3739 lr=0.00032 15178 tok/s, ETA 1862s
+  step  3600/8000: train=2.2853 val=2.3570 lr=0.00030 15181 tok/s, ETA 1780s
+  step  3800/8000: train=2.3676 val=2.3392 lr=0.00028 15185 tok/s, ETA 1699s
+  step  4000/8000: train=2.0762 val=2.2837 lr=0.00026 15187 tok/s, ETA 1618s
+  step  4200/8000: train=2.0855 val=2.2930 lr=0.00024 15185 tok/s, ETA 1537s
+  step  4400/8000: train=2.1836 val=2.2570 lr=0.00022 15186 tok/s, ETA 1456s
+  step  4600/8000: train=2.1202 val=2.2624 lr=0.00020 15188 tok/s, ETA 1375s
+  step  4800/8000: train=2.1056 val=2.2159 lr=0.00018 15189 tok/s, ETA 1294s
+  step  5000/8000: train=2.0327 val=2.2316 lr=0.00016 15187 tok/s, ETA 1213s
+  step  5200/8000: train=2.2458 val=2.2192 lr=0.00014 15186 tok/s, ETA 1132s
+  step  5400/8000: train=1.9772 val=2.2177 lr=0.00013 15187 tok/s, ETA 1051s
+  step  5600/8000: train=2.2154 val=2.2120 lr=0.00011 15188 tok/s, ETA 970s
+  step  5800/8000: train=2.0443 val=2.1891 lr=0.00009 15189 tok/s, ETA 889s
+  step  6000/8000: train=1.8131 val=2.1701 lr=0.00008 15191 tok/s, ETA 808s
+  step  6200/8000: train=2.0733 val=2.1702 lr=0.00006 15193 tok/s, ETA 728s
+  step  6400/8000: train=2.0042 val=2.2052 lr=0.00005 15194 tok/s, ETA 647s
+  step  6600/8000: train=2.0273 val=2.1311 lr=0.00004 15194 tok/s, ETA 566s
+  step  6800/8000: train=2.1190 val=2.1663 lr=0.00003 15192 tok/s, ETA 485s
+  step  7000/8000: train=2.0253 val=2.1573 lr=0.00002 15190 tok/s, ETA 404s
+  step  7200/8000: train=2.0852 val=2.1492 lr=0.00001 15190 tok/s, ETA 323s
+  step  7400/8000: train=1.9487 val=2.1325 lr=0.00001 15191 tok/s, ETA 242s
+  step  7600/8000: train=2.0246 val=2.1196 lr=0.00000 15192 tok/s, ETA 161s
+  step  7800/8000: train=1.9542 val=2.1565 lr=0.00000 15193 tok/s, ETA 80s
+  step  7999/8000: train=2.1067 val=2.1261 lr=0.00000 15194 tok/s, ETA 0s
+  final val loss: 2.1163 (3242s training)
+
+=== SUMMARY ===
+  baseline   (22,513,248 params, non-emb 7,983,936): val_loss = 2.0265
+  uaware     (18,551,520 params, non-emb 4,022,208): val_loss = 2.2355
+  smaller    (13,944,600 params, non-emb 3,854,800): val_loss = 2.1163
+
+  ✗ U-aware does NOT beat smaller-baseline (Δ = -0.1192). U-pattern not informative as constraint.
+
+results: /tmp/e28_gpu_results.json

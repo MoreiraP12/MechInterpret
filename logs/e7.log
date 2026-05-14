@@ -1,0 +1,20 @@
+loading gpt-2 small…
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12170.27it/s]
+Building depth-4 codebook…
+  1959 entries
+ln_id	loss_orig	loss_eml	loss_linchan	loss_fakelin	delta_eml	delta_linchan	delta_fakelin
+  L0.ln_1: fitting 768 channels on 1028 tokens…
+    768/768 channels fitted in 55.4s
+    per-channel test_mse: min=2.03e-03 median=7.93e-03 max=2.12e-01
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+L0.ln_1	1.2103	1.2011	1.2207	1.6929	-0.0092	+0.0104	+0.4826
+  L6.ln_1: fitting 768 channels on 1028 tokens…
+    768/768 channels fitted in 56.1s
+    per-channel test_mse: min=1.39e-03 median=1.09e-02 max=4.37e-01
+L6.ln_1	1.2103	1.1922	1.2484	9.5435	-0.0181	+0.0382	+8.3332
+  L11.ln_1: fitting 768 channels on 1028 tokens…
+    768/768 channels fitted in 49.2s
+    per-channel test_mse: min=5.12e-04 median=9.61e-03 max=3.24e-01
+L11.ln_1	1.2103	1.2144	1.2125	2.1976	+0.0041	+0.0022	+0.9873
+
+results: /Users/pedro/Desktop/eml_v2/results/e7_ln_ablation.tsv, /Users/pedro/Desktop/eml_v2/results/e7_ln_ablation.json

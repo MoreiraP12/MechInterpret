@@ -1,0 +1,86 @@
+loading tinystories…
+  loaded 200000 tokens, vocab=70
+train=190000 val=10000 tokens, vocab=70
+
+=== Baseline (full at every layer) ===
+  params: 628,032
+  step 0/2000: train=61.2945 val=58.5319 (0s elapsed, ~802s remaining)
+  step 100/2000: train=3.7165 val=3.8350 (27s elapsed, ~512s remaining)
+  step 200/2000: train=2.8533 val=2.9394 (53s elapsed, ~474s remaining)
+  step 300/2000: train=2.7212 val=2.8492 (79s elapsed, ~449s remaining)
+  step 400/2000: train=2.6099 val=2.8098 (147s elapsed, ~587s remaining)
+  step 500/2000: train=2.5045 val=2.5838 (188s elapsed, ~564s remaining)
+  step 600/2000: train=2.4991 val=2.6396 (219s elapsed, ~510s remaining)
+  step 700/2000: train=2.5451 val=2.6216 (246s elapsed, ~456s remaining)
+  step 800/2000: train=2.4513 val=2.5759 (271s elapsed, ~407s remaining)
+  step 900/2000: train=2.4004 val=2.5591 (300s elapsed, ~367s remaining)
+  step 1000/2000: train=2.3826 val=2.4704 (323s elapsed, ~323s remaining)
+  step 1100/2000: train=2.3810 val=2.4317 (346s elapsed, ~283s remaining)
+  step 1200/2000: train=2.3923 val=2.3907 (368s elapsed, ~245s remaining)
+  step 1300/2000: train=2.4099 val=2.4001 (406s elapsed, ~219s remaining)
+  step 1400/2000: train=2.3634 val=2.4025 (431s elapsed, ~185s remaining)
+  step 1500/2000: train=2.3399 val=2.3813 (455s elapsed, ~152s remaining)
+  step 1600/2000: train=2.2929 val=2.3060 (479s elapsed, ~120s remaining)
+  step 1700/2000: train=2.2771 val=2.3093 (501s elapsed, ~88s remaining)
+  step 1800/2000: train=2.2446 val=2.2831 (524s elapsed, ~58s remaining)
+  step 1900/2000: train=2.2442 val=2.2242 (547s elapsed, ~29s remaining)
+  final val loss: 2.2368 (572s training)
+
+=== U-aware (axis-aligned at L0, L1, L4, L5; full at L2, L3) ===
+  params: 283,360
+  step 0/2000: train=50.3316 val=49.8450 (2s elapsed, ~3130s remaining)
+  step 100/2000: train=5.7399 val=5.7852 (130s elapsed, ~2479s remaining)
+  step 200/2000: train=3.4848 val=3.5804 (268s elapsed, ~2415s remaining)
+  step 300/2000: train=3.0510 val=3.0685 (385s elapsed, ~2179s remaining)
+  step 400/2000: train=2.8978 val=2.8727 (588s elapsed, ~2351s remaining)
+  step 500/2000: train=2.7612 val=2.8614 (1300s elapsed, ~3901s remaining)
+  step 600/2000: train=2.7368 val=2.8065 (1448s elapsed, ~3378s remaining)
+  step 700/2000: train=2.6725 val=2.7319 (1666s elapsed, ~3093s remaining)
+  step 800/2000: train=2.6649 val=2.7014 (1860s elapsed, ~2790s remaining)
+  step 900/2000: train=2.5908 val=2.6400 (2114s elapsed, ~2584s remaining)
+  step 1000/2000: train=2.5252 val=2.6665 (2371s elapsed, ~2371s remaining)
+  step 1100/2000: train=2.5179 val=2.6068 (2611s elapsed, ~2136s remaining)
+  step 1200/2000: train=2.5218 val=2.6257 (2873s elapsed, ~1915s remaining)
+  step 1300/2000: train=2.5099 val=2.5653 (3108s elapsed, ~1673s remaining)
+  step 1400/2000: train=2.4832 val=2.5932 (3352s elapsed, ~1436s remaining)
+  step 1500/2000: train=2.4964 val=2.5608 (3569s elapsed, ~1190s remaining)
+  step 1600/2000: train=2.4767 val=2.6153 (4022s elapsed, ~1005s remaining)
+  step 1700/2000: train=2.4800 val=2.5373 (4198s elapsed, ~741s remaining)
+  step 1800/2000: train=2.4059 val=2.5587 (4383s elapsed, ~487s remaining)
+  step 1900/2000: train=2.4162 val=2.4496 (5147s elapsed, ~271s remaining)
+  final val loss: 2.4624 (5335s training)
+
+=== Smaller baseline (H=68 ≈ U-aware param count) ===
+  params: 347,000
+  step 0/2000: train=39.3683 val=37.4823 (0s elapsed, ~703s remaining)
+  step 100/2000: train=3.8406 val=3.8961 (22s elapsed, ~426s remaining)
+  step 200/2000: train=3.0715 val=3.1264 (42s elapsed, ~382s remaining)
+  step 300/2000: train=2.8064 val=2.8609 (63s elapsed, ~359s remaining)
+  step 400/2000: train=2.6830 val=2.8057 (91s elapsed, ~364s remaining)
+  step 500/2000: train=2.6371 val=2.8001 (112s elapsed, ~337s remaining)
+  step 600/2000: train=2.5565 val=2.6581 (137s elapsed, ~320s remaining)
+  step 700/2000: train=2.5319 val=2.5862 (160s elapsed, ~296s remaining)
+  step 800/2000: train=2.4496 val=2.4897 (181s elapsed, ~272s remaining)
+  step 900/2000: train=2.4423 val=2.5172 (207s elapsed, ~253s remaining)
+  step 1000/2000: train=2.4493 val=2.4937 (239s elapsed, ~239s remaining)
+  step 1100/2000: train=2.4277 val=2.4651 (261s elapsed, ~214s remaining)
+  step 1200/2000: train=2.4133 val=2.4280 (287s elapsed, ~191s remaining)
+  step 1300/2000: train=2.3813 val=2.3927 (308s elapsed, ~166s remaining)
+  step 1400/2000: train=2.3279 val=2.4335 (328s elapsed, ~140s remaining)
+  step 1500/2000: train=2.3884 val=2.3489 (348s elapsed, ~116s remaining)
+  step 1600/2000: train=2.3087 val=2.3731 (369s elapsed, ~92s remaining)
+  step 1700/2000: train=2.2769 val=2.3531 (390s elapsed, ~69s remaining)
+  step 1800/2000: train=2.2703 val=2.3147 (409s elapsed, ~45s remaining)
+  step 1900/2000: train=2.2773 val=2.3159 (429s elapsed, ~23s remaining)
+  final val loss: 2.2799 (450s training)
+
+=== SUMMARY ===
+  Baseline (628,032 params): val_loss = 2.2368
+  U-aware  (283,360 params): val_loss = 2.4624
+  Smaller  (347,000 params): val_loss = 2.2799
+  Δ(U-aware - Baseline) = +0.2256
+  Δ(Smaller - Baseline) = +0.0432
+  Δ(U-aware - Smaller) = +0.1824
+  ✗ U-aware does NOT beat matched-param baseline — U-pattern may not be informative
+
+results: /Users/pedro/Desktop/eml_v2/results/e28_train_matched.json

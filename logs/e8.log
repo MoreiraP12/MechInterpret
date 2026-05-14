@@ -1,0 +1,53 @@
+loading gpt-2 small…
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 31184.42it/s]
+loading WikiText-103…
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+  calib: 1024 tokens, eval: 50000 tokens
+  eval split into 49 chunks
+
+Building depth-4 codebook…
+  1959 entries
+
+Collecting LN I/O on calibration…
+  captured 25 LayerNorms
+
+Fitting EML per-channel for every LN (this is the expensive step)…
+  L0.ln_1: 768/768 fits in 65.7s, median test_mse=7.74e-03
+  L0.ln_2: 768/768 fits in 67.9s, median test_mse=2.67e-02
+  L1.ln_1: 768/768 fits in 79.8s, median test_mse=6.37e-03
+  L1.ln_2: 768/768 fits in 72.7s, median test_mse=7.25e-03
+  L2.ln_1: 768/768 fits in 77.3s, median test_mse=6.54e-03
+  L2.ln_2: 768/768 fits in 62.4s, median test_mse=6.98e-03
+  L3.ln_1: 768/768 fits in 57.4s, median test_mse=7.19e-03
+  L3.ln_2: 768/768 fits in 56.8s, median test_mse=8.95e-03
+  L4.ln_1: 768/768 fits in 58.5s, median test_mse=8.74e-03
+  L4.ln_2: 768/768 fits in 57.4s, median test_mse=8.30e-03
+  L5.ln_1: 768/768 fits in 55.9s, median test_mse=9.46e-03
+  L5.ln_2: 768/768 fits in 56.8s, median test_mse=9.13e-03
+  L6.ln_1: 768/768 fits in 58.2s, median test_mse=9.57e-03
+  L6.ln_2: 768/768 fits in 55.2s, median test_mse=1.01e-02
+  L7.ln_1: 768/768 fits in 54.8s, median test_mse=1.00e-02
+  L7.ln_2: 768/768 fits in 56.3s, median test_mse=1.26e-02
+  L8.ln_1: 768/768 fits in 61.8s, median test_mse=1.03e-02
+  L8.ln_2: 768/768 fits in 58.4s, median test_mse=9.44e-03
+  L9.ln_1: 768/768 fits in 57.5s, median test_mse=7.75e-03
+  L9.ln_2: 768/768 fits in 56.0s, median test_mse=1.04e-02
+  L10.ln_1: 768/768 fits in 55.7s, median test_mse=8.07e-03
+  L10.ln_2: 768/768 fits in 60.6s, median test_mse=1.55e-02
+  L11.ln_1: 768/768 fits in 56.7s, median test_mse=9.06e-03
+  L11.ln_2: 768/768 fits in 56.5s, median test_mse=3.75e-02
+  ln_f: 768/768 fits in 56.7s, median test_mse=3.74e-02
+  total fitting wall: 1512.8s
+
+Building EML / shuffled-EML / random-EML / linear / fakeln modules…
+
+Running all 6 conditions on held-out…
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  orig: loss=3.4945 CI=[3.4478, 3.5389] (43.3s)
+  eml: loss=9.2458 CI=[8.6318, 9.9988] (65.8s)
+  shuffle: loss=20.2550 CI=[19.9863, 20.6318] (72.2s)
+  random: loss=8.6354 CI=[8.5606, 8.7077] (76.1s)
+  linear: loss=40.3640 CI=[36.6876, 45.0987] (66.3s)
+  fakeln: loss=36007.4071 CI=[34988.2103, 37217.0643] (64.8s)
+
+results: /Users/pedro/Desktop/eml_v2/results/e8_chain_replace.tsv, /Users/pedro/Desktop/eml_v2/results/e8_chain_replace.json

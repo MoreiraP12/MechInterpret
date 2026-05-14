@@ -1,0 +1,4 @@
+ln_id	loss_orig	loss_eml	loss_linchan	loss_fakelin	delta_eml	delta_linchan	delta_fakelin
+L0.ln_1	1.2103	1.2011	1.2207	1.6929	-0.0092	+0.0104	+0.4826
+L6.ln_1	1.2103	1.1922	1.2484	9.5435	-0.0181	+0.0382	+8.3332
+L11.ln_1	1.2103	1.2144	1.2125	2.1976	+0.0041	+0.0022	+0.9873

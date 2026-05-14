@@ -1,0 +1,29 @@
+
+=== state-spaces/mamba-130m-hf ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The fast path is not available because one of `(selective_state_update, selective_scan_fn, causal_conv1d_fn, causal_conv1d_update, mamba_inner_fn)` is None. Falling back to the sequential implementation of Mamba, as use_mambapy is set to False. To install follow https://github.com/state-spaces/mamba/#installation for mamba-ssm and install the kernels library using `pip install kernels` or https://github.com/Dao-AILab/causal-conv1d for causal-conv1d. For the mamba.py backend, follow https://github.com/alxndrTL/mamba.py.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 48919.06it/s]
+  loaded: 25 norms ({'MambaRMSNorm'})
+  scanned in 7.6s
+
+=== state-spaces/mamba-370m-hf ===
+Loading weights:   0%|          | 0/482 [00:00<?, ?it/s]Loading weights: 100%|██████████| 482/482 [00:00<00:00, 8622.41it/s]
+  loaded: 49 norms ({'MambaRMSNorm'})
+  scanned in 24.0s
+
+=== state-spaces/mamba-790m-hf ===
+Loading weights:   0%|          | 0/482 [00:00<?, ?it/s]Loading weights: 100%|██████████| 482/482 [00:00<00:00, 8765.53it/s]
+  loaded: 49 norms ({'MambaRMSNorm'})
+  scanned in 41.6s
+
+=== RWKV/rwkv-4-169m-pile ===
+Loading weights:   0%|          | 0/222 [00:00<?, ?it/s]Loading weights: 100%|██████████| 222/222 [00:00<00:00, 51652.27it/s]
+  loaded: 26 norms ({'LayerNorm'})
+  scanned in 1.9s
+
+=== RWKV/rwkv-4-430m-pile ===
+Loading weights:   0%|          | 0/438 [00:00<?, ?it/s]Loading weights: 100%|██████████| 438/438 [00:00<00:00, 47006.43it/s]
+  loaded: 50 norms ({'LayerNorm'})
+  scanned in 4.8s
+
+results: /Users/pedro/Desktop/eml_v2/results/e18_non_attention.tsv, /Users/pedro/Desktop/eml_v2/results/e18_non_attention.json

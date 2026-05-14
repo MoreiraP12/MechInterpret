@@ -1,0 +1,222 @@
+[
+  {
+    "model": "gpt2",
+    "hidden_dim": 768,
+    "n_norms": 25,
+    "per_ln": [
+      {
+        "name": "transformer.h.0.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 747,
+        "r2_gt_0_5": 768,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.0032783634539644093
+      },
+      {
+        "name": "transformer.h.4.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 758,
+        "r2_gt_0_5": 765,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.0048305203512670905
+      },
+      {
+        "name": "transformer.h.8.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 761,
+        "r2_gt_0_5": 766,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.003923379238877076
+      },
+      {
+        "name": "transformer.ln_f",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 768,
+        "r2_gt_0_5": 768,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 0,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.011431326781415231
+      }
+    ]
+  },
+  {
+    "model": "distilgpt2",
+    "hidden_dim": 768,
+    "n_norms": 13,
+    "per_ln": [
+      {
+        "name": "transformer.h.0.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 753,
+        "r2_gt_0_5": 768,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.003313398643855364
+      },
+      {
+        "name": "transformer.h.2.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 761,
+        "r2_gt_0_5": 764,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.004552692894566021
+      },
+      {
+        "name": "transformer.h.4.ln_1",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 761,
+        "r2_gt_0_5": 765,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.005540997194255837
+      },
+      {
+        "name": "transformer.ln_f",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 757,
+        "r2_gt_0_5": 762,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 2,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.009066464123561664
+      }
+    ]
+  },
+  {
+    "model": "EleutherAI/pythia-160m",
+    "hidden_dim": 768,
+    "n_norms": 25,
+    "per_ln": [
+      {
+        "name": "gpt_neox.layers.0.input_layernorm",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 768,
+        "r2_gt_0_5": 768,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.002045152057587749
+      },
+      {
+        "name": "gpt_neox.layers.4.input_layernorm",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 204,
+        "r2_gt_0_5": 745,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 0,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.012734105418923848
+      },
+      {
+        "name": "gpt_neox.layers.8.input_layernorm",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 438,
+        "r2_gt_0_5": 756,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 0,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.01345730026604543
+      },
+      {
+        "name": "gpt_neox.final_layer_norm",
+        "hidden_dim": 768,
+        "n_tokens": 540,
+        "r2_gt_0_9": 2,
+        "r2_gt_0_5": 160,
+        "total_channels": 768,
+        "n_probed": 16,
+        "strong_lt_001": 0,
+        "strong_lt_005": 0,
+        "best_test_mse": 0.06061577501434363
+      }
+    ]
+  },
+  {
+    "model": "EleutherAI/pythia-410m",
+    "hidden_dim": 1024,
+    "n_norms": 49,
+    "per_ln": [
+      {
+        "name": "gpt_neox.layers.0.input_layernorm",
+        "hidden_dim": 1024,
+        "n_tokens": 540,
+        "r2_gt_0_9": 1024,
+        "r2_gt_0_5": 1024,
+        "total_channels": 1024,
+        "n_probed": 16,
+        "strong_lt_001": 16,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.001399026923608487
+      },
+      {
+        "name": "gpt_neox.layers.8.input_layernorm",
+        "hidden_dim": 1024,
+        "n_tokens": 540,
+        "r2_gt_0_9": 497,
+        "r2_gt_0_5": 982,
+        "total_channels": 1024,
+        "n_probed": 16,
+        "strong_lt_001": 15,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.005878064405795119
+      },
+      {
+        "name": "gpt_neox.layers.16.input_layernorm",
+        "hidden_dim": 1024,
+        "n_tokens": 540,
+        "r2_gt_0_9": 643,
+        "r2_gt_0_5": 1014,
+        "total_channels": 1024,
+        "n_probed": 16,
+        "strong_lt_001": 11,
+        "strong_lt_005": 16,
+        "best_test_mse": 0.007288585497814481
+      },
+      {
+        "name": "gpt_neox.final_layer_norm",
+        "hidden_dim": 1024,
+        "n_tokens": 540,
+        "r2_gt_0_9": 852,
+        "r2_gt_0_5": 1023,
+        "total_channels": 1024,
+        "n_probed": 16,
+        "strong_lt_001": 0,
+        "strong_lt_005": 15,
+        "best_test_mse": 0.034057279188018194
+      }
+    ]
+  }
+]

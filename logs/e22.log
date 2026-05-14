@@ -1,0 +1,128 @@
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11502.10it/s]
+  no real trough (min r²>0.9 = 98.2% > 85%) — skipping
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:49,  2.97it/s]Loading weights:  81%|████████  | 120/148 [00:00<00:00, 356.17it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 283.93it/s]
+  trough: gpt_neox.layers.4.input_layernorm (L=4, r²>0.9 = 15.9%)
+  X shape: (343, 768)
+  top-10 singular values: [1022.5050048828125, 97.56069946289062, 56.80223846435547, 48.90245819091797, 46.93309020996094, 41.601680755615234, 39.54320526123047, 37.87215805053711, 36.63153076171875, 35.53443145751953]
+  lm_head shape: (50304, 768)
+  v_0 (var=95.0%): top: 'chor' | 'auc' | 'sche' | 'casters' | 'zilla' | 'ames' | 'reserved' | 'richt'
+           bottom: ' nucleotide' | ' nitrogen' | ' correspondence' | ' finances' | ' taste' | ' systematic' | ' yield' | ' intracellular'
+  v_1 (var=0.9%): top: 'msgstr' | 'npmjs' | 'О' | 'У' | 'golang' | 'Errno' | ' И' | 'oxford'
+           bottom: 'ές' | 'нач' | 'ῶ' | 'ная' | 'θη' | ' appointments' | 'ρε' | 'ая'
+  v_2 (var=0.3%): top: ' rare' | ' State' | ' doping' | ' analytical' | ' absolute' | 'OLOG' | ' Chemistry' | ' doubtful'
+           bottom: 'itone' | ' herself' | 'resses' | 'horn' | 'gang' | 'creen' | 'header' | 'ocks'
+  v_3 (var=0.2%): top: '�' | ' Publ' | '�' | '�' | '�' | '�' | '�' | '�'
+           bottom: 'axon' | ' supposed' | 'parison' | 'front' | 'spot' | 'htra' | 'exception' | 'wl'
+  v_4 (var=0.2%): top: 'cation' | ' individually' | ' impression' | 'nier' | ' minded' | ' individuals' | 'heet' | ' individual'
+           bottom: '�' | '�' | '�' | '�' | 'itled' | 'uto' | '�' | ' Awards'
+  v_5 (var=0.2%): top: '�' | '思' | ' cheer' | 'て' | 'ware' | 'ん' | 'さん' | '列'
+           bottom: ' barrier' | ' itself' | 'ypse' | ' tra' | ' same' | ' permeability' | ' cosa' | 'apine'
+  v_6 (var=0.1%): top: 'observed' | 'ermost' | 'ство' | '){#' | 'ulative' | 'ств' | 'iest' | 'ました'
+           bottom: ' alike' | ' Esq' | ' Ltd' | ' proudly' | 'hips' | ' loyal' | 'let' | 'hip'
+  v_7 (var=0.1%): top: '��' | '�' | '��' | '�' | '�' | '�' | '�' | 'ာ'
+           bottom: ' existed' | ' ago' | 'uality' | ' elapsed' | ' exists' | 'pieces' | 'abouts' | 'bare'
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights:   1%|          | 1/197 [00:00<01:29,  2.20it/s]Loading weights:  69%|██████▊   | 135/197 [00:00<00:00, 301.18it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 363.52it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 281.00it/s]
+  trough: model.decoder.layers.2.self_attn_layer_norm (L=2, r²>0.9 = 15.4%)
+  X shape: (349, 768)
+  top-10 singular values: [419.05413818359375, 13.38013744354248, 7.316462993621826, 6.772826671600342, 6.309945583343506, 6.000229835510254, 5.854684352874756, 5.588328838348389, 5.396431922912598, 5.125716686248779]
+  lm_head shape: (50272, 768)
+  v_0 (var=99.3%): top: ' 4090' | ".''." | 'GGGGGGGG' | 'everal' | 'tnc' | '�' | 'cffff' | ' ._'
+           bottom: '-' | ',' | ' and' | ' the' | '\n' | ' a' | '.' | ' "'
+  v_1 (var=0.1%): top: '��極' | ' 4090' | 'dylib' | '��' | 'akeru' | 'sbm' | '��' | 'Magikarp'
+           bottom: ',' | '.' | ' the' | '-' | '\n' | ' and' | ' a' | ' in'
+  v_2 (var=0.0%): top: '.' | ',' | ' and' | ';' | '-' | '!' | ' (' | '\n'
+           bottom: 'awaru' | '��極' | '姫' | 'shapeshifter' | ' 4090' | 'VIDIA' | '覚醒' | '��'
+  v_3 (var=0.0%): top: ".''." | '.' | 'acebook' | 'TEXTURE' | 'iosyn' | 'CLASSIFIED' | ' mosqu' | ' councill'
+           bottom: ' the' | ' a' | ' an' | 'the' | ' their' | ' our' | ' your' | ' most'
+  v_4 (var=0.0%): top: ' bat' | ' fox' | 'bat' | 'et' | 'es' | ' bush' | ' dog' | 'emer'
+           bottom: ' unhappy' | ' happy' | ' dissatisfied' | 'happy' | ' happier' | ' satisfied' | ' miserable' | ' happiest'
+  v_5 (var=0.0%): top: ' quick' | ' happy' | ' dog' | ' fox' | ' brown' | ' lazy' | ' family' | ' bad'
+           bottom: 'dfx' | 'VIDIA' | '��極' | 'itially' | ' 0004' | 'sembly' | 'awaru' | ' ());'
+  v_6 (var=0.0%): top: ' Unloaded' | 'milo' | 'ruciating' | ' 4090' | ' Leilan' | ' Carbuncle' | ' psychiat' | 'Magikarp'
+           bottom: ' times' | ' of' | ' time' | ' long' | ' best' | ' worst' | ' possible' | ' years'
+  v_7 (var=0.0%): top: ' family' | ' of' | ' families' | ' in' | 'family' | ' parents' | ' Family' | ' children'
+           bottom: 'Interstitial' | ' 4090' | ' Marketable' | 'Depths' | '��' | '��' | 'accompan' | '20439'
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4193.96it/s]
+  trough: model.layers.12.input_layernorm (L=12, r²>0.9 = 10.2%)
+  X shape: (335, 576)
+  top-10 singular values: [75278.0234375, 798.7078857421875, 505.82342529296875, 476.3826599121094, 445.1724548339844, 438.4280090332031, 411.1292724609375, 395.87689208984375, 380.32427978515625, 368.9825134277344]
+  lm_head shape: (49152, 576)
+  v_0 (var=99.9%): top: '�' | ',,,,' | 'HET' | 'Sov' | 'TSD' | ' disadvant' | ' interspers' | '^^'
+           bottom: ' (' | '\n' | '.' | ' Rebell' | '_' | ',' | ' Abbas' | '-'
+  v_1 (var=0.0%): top: ',' | ' each' | ' away' | ' come' | ' once' | ' become' | ' traversed' | ' LICENSE'
+           bottom: ' glo' | 'theless' | '}",' | ']",' | '�' | ' dismant' | 'adays' | ')."'
+  v_2 (var=0.0%): top: ',' | '.' | '-' | ' ' | ' (' | ' and' | ' A' | ' for'
+           bottom: 'νω' | 'ozilla' | 'ομαι' | 'gevity' | 'oglyph' | 'orphic' | 'edom' | 'IUCN'
+  v_3 (var=0.0%): top: ' preserv' | 'gering' | ' impul' | 'ness' | 'most' | 'liness' | '’;' | ' injust'
+           bottom: 'askan' | 'ipolar' | 'tenant' | 'onsai' | 'airobi' | 'riks' | 'raine' | 'borg'
+  v_4 (var=0.0%): top: ' without' | ' too' | ' also' | ' have' | ' accurately' | ' has' | ' again' | '’'
+           bottom: 'othered' | 'feit' | 'olks' | 'yset' | 'ties' | 'enta' | 'ives' | 'dos'
+  v_5 (var=0.0%): top: ' himself' | ' own' | ' Himself' | 'selves' | ' herself' | ' rights' | ' themselves' | ' unique'
+           bottom: 'idious' | 'acher' | 'UDE' | 'conds' | 'IMIT' | 'essee' | 'SUM' | 'neapolis'
+  v_6 (var=0.0%): top: 'udo' | 'hema' | 'ensin' | 'ensions' | 'ricula' | 'eron' | 'illion' | 'ansi'
+           bottom: 'Ident' | ' different' | ' determination' | 'ity' | ' forgetting' | ' variance' | ' readers' | ' nature'
+  v_7 (var=0.0%): top: 'quakes' | 'spers' | 'quake' | 'doors' | 'erally' | 'rimental' | 'sohn' | 'lectric'
+           bottom: 'ison' | ' later' | 'b' | ' else' | ' academ' | ' manually' | 'aker' | ' other'
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:53,  1.76it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:02, 60.39it/s]Loading weights:  24%|██▍       | 48/201 [00:00<00:02, 70.82it/s]Loading weights:  30%|███       | 61/201 [00:01<00:02, 56.50it/s]Loading weights:  35%|███▌      | 71/201 [00:01<00:02, 58.14it/s]Loading weights:  40%|███▉      | 80/201 [00:01<00:01, 60.64it/s]Loading weights:  44%|████▍     | 88/201 [00:01<00:01, 57.50it/s]Loading weights:  47%|████▋     | 95/201 [00:01<00:02, 51.52it/s]Loading weights:  51%|█████     | 103/201 [00:02<00:02, 44.86it/s]Loading weights:  56%|█████▌    | 112/201 [00:02<00:01, 46.19it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 47.42it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 50.61it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 50.58it/s]Loading weights:  74%|███████▎  | 148/201 [00:02<00:01, 46.50it/s]Loading weights:  78%|███████▊  | 157/201 [00:03<00:01, 43.94it/s]Loading weights:  83%|████████▎ | 166/201 [00:03<00:00, 40.88it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 41.26it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 43.87it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 49.62it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 50.29it/s]
+  trough: model.layers.3.input_layernorm (L=3, r²>0.9 = 27.2%)
+  X shape: (381, 2048)
+  top-10 singular values: [428.1910095214844, 4.57700777053833, 4.203873634338379, 3.6421523094177246, 3.388536214828491, 3.197632312774658, 3.1630492210388184, 3.09132719039917, 3.013594388961792, 2.9411427974700928]
+  lm_head shape: (32000, 2048)
+  v_0 (var=99.8%): top: 'Мос' | 'Discogs' | 'ügel' | 'Резу' | 'nę' | 'üs' | 'MyClass' | '();`'
+           bottom: 'reactjs' | 'angularjs' | 'leng' | 'underlying' | 'jak' | 'nab' | 'стоя' | 'kop'
+  v_1 (var=0.0%): top: '-' | 'and' | 'est' | '/' | 'ified' | '(' | 'ity' | '‐'
+           bottom: 'англ' | 'odore' | 'atre' | 'iber' | 'entire' | 'kel' | 'textt' | 'rew'
+  v_2 (var=0.0%): top: 'už' | 'ędz' | 'ześ' | 'irat' | '↔' | '⇒' | 'ROUP' | '人'
+           bottom: '®' | '\x9d' | 'buntu' | '™' | 'ridge' | 'itories' | 'Multimedia' | 'istan'
+  v_3 (var=0.0%): top: 'een' | 'ago' | 'hes' | 'of' | 'anguage' | 'Hash' | 'mill' | 'here'
+           bottom: 'kende' | 'dade' | 'född' | 'égl' | 'üg' | 'iedz' | 'さ' | 'nitt'
+  v_4 (var=0.0%): top: 'omen' | 'olds' | 'omin' | 'istan' | 'or' | 'fav' | 'ones' | 'conditions'
+           bottom: 'ixa' | 'ť' | 'amar' | 'MAP' | 'rí' | 'achsen' | 'ependant' | 'ciu'
+  v_5 (var=0.0%): top: 'öv' | 'leben' | 'Ô' | 'ivatal' | 'unnable' | '员' | 'фев' | 'jours'
+           bottom: 'urch' | 'eman' | 'cir' | 'eri' | 'sr' | 'etc' | 'etc' | 'ede'
+  v_6 (var=0.0%): top: 'ouvelles' | 'historique' | 'arda' | 'alia' | '津' | 'comot' | 'üd' | 'пада'
+           bottom: 'iven' | 'wards' | 'mvc' | '�' | 'ort' | 'ilt' | 'tät' | 'ault'
+  v_7 (var=0.0%): top: 'hagen' | 'jem' | 'swift' | 'itzen' | 'ppings' | 'ّ' | 'irs' | 'Mu'
+           bottom: 'nan' | 'ular' | 'arda' | 'alion' | 'criv' | 'ille' | 'propos' | 'lan'
+
+=== state-spaces/mamba-130m-hf ===
+[transformers] The fast path is not available because one of `(selective_state_update, selective_scan_fn, causal_conv1d_fn, causal_conv1d_update, mamba_inner_fn)` is None. Falling back to the sequential implementation of Mamba, as use_mambapy is set to False. To install follow https://github.com/state-spaces/mamba/#installation for mamba-ssm and install the kernels library using `pip install kernels` or https://github.com/Dao-AILab/causal-conv1d for causal-conv1d. For the mamba.py backend, follow https://github.com/alxndrTL/mamba.py.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 5949.72it/s]
+  trough: backbone.layers.23.norm (L=23, r²>0.9 = 0.3%)
+  X shape: (343, 768)
+  top-10 singular values: [1924.4564208984375, 1094.615966796875, 879.786865234375, 778.9342041015625, 704.3863525390625, 631.2079467773438, 543.5126953125, 531.1810913085938, 498.64453125, 449.8367004394531]
+  lm_head shape: (50280, 768)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPTNeoXTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  v_0 (var=33.7%): top: '��' | ' predecess' | 'gorithm' | 'ometimes' | ' opio' | 'ORAND' | 'PDATE' | 'scious'
+           bottom: '-' | '_' | '\n' | '/' | 'B' | '(' | 's' | 'b'
+  v_1 (var=10.9%): top: ',' | ' (' | ' and' | ' in' | '-' | '\n' | '.' | ' "'
+           bottom: 'sembly' | 'acebook' | 'ometimes' | '��' | 'icrosoft' | 'uvant' | 'enment' | 'ORAND'
+  v_2 (var=7.0%): top: 'inical' | 'PDATE' | 'bsite' | 'ometimes' | 'sembly' | 'izontal' | 'utative' | 'ORAND'
+           bottom: ',' | ' in' | '-' | ' a' | ' and' | ' to' | ' the' | ' at'
+  v_3 (var=5.5%): top: '.' | ',' | ':' | ';' | '!' | '."' | '/' | '-'
+           bottom: '��' | '[]$' | 'PDATE' | ' photograp' | ' predecess' | 'gorithm' | ' algorith' | ' orche'
+  v_4 (var=4.5%): top: 'ане' | 'ים' | '�' | 'omaterials' | '�' | 'ود' | 'ور' | 'ρί'
+           bottom: 'chemia' | ' occas' | 'neapolis' | '��' | 'Behavior' | 'behavior' | 'colors' | 'schem'
+  v_5 (var=3.6%): top: '.' | ' hob' | ' lup' | ' femur' | 'fox' | 'dog' | 'osidase' | 'doc'
+           bottom: ' occas' | 'ozygous' | ' Leban' | ' proport' | 'idemargin' | 'iscussion' | ' BytePtrFromString' | ' /*!'
+  v_6 (var=2.7%): top: ' hadn' | ' the' | ' wasn' | 'était' | ' there' | ' a' | ' two' | ' didn'
+           bottom: 'aphragm' | 'grily' | ' LIABLE' | 'uitary' | 'ousseau' | ' benefici' | 'uclide' | 'ailure'
+  v_7 (var=2.6%): top: 'uilt' | '"}](#' | 'typen' | 'ometimes' | 'acebook' | 'gether' | 'AtA' | 'ccording'
+           bottom: ' specifically' | '.' | ' precise' | ' specific' | ' call' | ' exact' | ' precisely' | ' exactly'
+
+=== RWKV/rwkv-4-169m-pile ===
+Loading weights:   0%|          | 0/222 [00:00<?, ?it/s]Loading weights: 100%|██████████| 222/222 [00:00<00:00, 33949.59it/s]
+  RWKV/rwkv-4-169m-pile: crashed (not enough values to unpack (expected 4, got 3))
+
+results: /Users/pedro/Desktop/eml_v2/results/e22_vocab_projection.json

@@ -1,0 +1,44 @@
+
+=== gpt2 ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 8625.22it/s]
+  25 norms
+  scanned in 2.3s
+
+=== EleutherAI/pythia-160m ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<01:18,  1.87it/s]Loading weights:  81%|████████  | 120/148 [00:00<00:00, 252.38it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 206.06it/s]
+  25 norms
+  scanned in 1.0s
+
+=== EleutherAI/pythia-410m ===
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<02:04,  2.34it/s]Loading weights:  29%|██▉       | 84/292 [00:00<00:01, 203.34it/s]Loading weights:  44%|████▍     | 128/292 [00:00<00:00, 184.34it/s]Loading weights:  55%|█████▍    | 160/292 [00:01<00:00, 173.98it/s]Loading weights:  70%|██████▉   | 204/292 [00:01<00:00, 221.61it/s]Loading weights:  81%|████████  | 236/292 [00:01<00:00, 241.30it/s]Loading weights:  91%|█████████▏| 267/292 [00:01<00:00, 236.03it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 200.24it/s]
+  49 norms
+  scanned in 2.2s
+
+=== facebook/opt-125m ===
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 2310.93it/s]
+  25 norms
+  scanned in 0.8s
+
+=== HuggingFaceTB/SmolLM-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 10871.35it/s]
+  61 norms
+  scanned in 4.0s
+
+=== TinyLlama/TinyLlama-1.1B-Chat-v1.0 ===
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/201 [00:00<00:05, 38.16it/s]Loading weights:   6%|▋         | 13/201 [00:00<00:03, 47.62it/s]Loading weights:  11%|█         | 22/201 [00:00<00:03, 47.88it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:03, 46.73it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:03, 49.96it/s]Loading weights:  24%|██▍       | 49/201 [00:01<00:03, 46.40it/s]Loading weights:  29%|██▉       | 58/201 [00:01<00:02, 48.46it/s]Loading weights:  33%|███▎      | 67/201 [00:01<00:02, 47.64it/s]Loading weights:  38%|███▊      | 76/201 [00:01<00:02, 46.51it/s]Loading weights:  42%|████▏     | 85/201 [00:01<00:02, 44.20it/s]Loading weights:  47%|████▋     | 94/201 [00:02<00:02, 45.15it/s]Loading weights:  51%|█████     | 103/201 [00:02<00:02, 44.55it/s]Loading weights:  56%|█████▌    | 112/201 [00:02<00:02, 42.09it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:02, 38.45it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 39.16it/s]Loading weights:  69%|██████▉   | 139/201 [00:03<00:01, 40.74it/s]Loading weights:  74%|███████▎  | 148/201 [00:03<00:01, 41.48it/s]Loading weights:  78%|███████▊  | 157/201 [00:03<00:01, 39.97it/s]Loading weights:  83%|████████▎ | 166/201 [00:03<00:00, 37.88it/s]Loading weights:  87%|████████▋ | 175/201 [00:04<00:00, 31.73it/s]Loading weights:  92%|█████████▏| 184/201 [00:04<00:00, 33.99it/s]Loading weights:  96%|█████████▌| 193/201 [00:04<00:00, 38.58it/s]Loading weights: 100%|██████████| 201/201 [00:04<00:00, 42.93it/s]
+  45 norms
+  scanned in 15.0s
+
+=== state-spaces/mamba-130m-hf ===
+[transformers] The fast path is not available because one of `(selective_state_update, selective_scan_fn, causal_conv1d_fn, causal_conv1d_update, mamba_inner_fn)` is None. Falling back to the sequential implementation of Mamba, as use_mambapy is set to False. To install follow https://github.com/state-spaces/mamba/#installation for mamba-ssm and install the kernels library using `pip install kernels` or https://github.com/Dao-AILab/causal-conv1d for causal-conv1d. For the mamba.py backend, follow https://github.com/alxndrTL/mamba.py.
+Loading weights:   0%|          | 0/242 [00:00<?, ?it/s]Loading weights: 100%|██████████| 242/242 [00:00<00:00, 14927.23it/s]
+  25 norms
+  scanned in 16.2s
+
+=== RWKV/rwkv-4-169m-pile ===
+Loading weights:   0%|          | 0/222 [00:00<?, ?it/s]Loading weights: 100%|██████████| 222/222 [00:00<00:00, 42734.20it/s]
+  26 norms
+  scanned in 2.4s
+
+results: /Users/pedro/Desktop/eml_v2/results/e23_token_position.tsv, /Users/pedro/Desktop/eml_v2/results/e23_token_position.json

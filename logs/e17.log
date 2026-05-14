@@ -1,0 +1,38 @@
+
+=== Qwen/Qwen2.5-0.5B ===
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:59,  1.21it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 348.51it/s]
+  loaded: 49 norms ({'Qwen2RMSNorm'})
+  scanned in 1.9s
+
+=== microsoft/phi-1_5 ===
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights:   1%|          | 2/341 [00:00<01:54,  2.97it/s]Loading weights:  19%|█▉        | 65/341 [00:00<00:02, 97.40it/s]Loading weights:  25%|██▍       | 85/341 [00:01<00:02, 107.62it/s]Loading weights:  30%|███       | 103/341 [00:01<00:02, 83.19it/s]Loading weights:  34%|███▍      | 116/341 [00:01<00:02, 83.73it/s]Loading weights:  38%|███▊      | 128/341 [00:01<00:03, 67.51it/s]Loading weights:  47%|████▋     | 159/341 [00:01<00:01, 105.13it/s]Loading weights:  51%|█████▏    | 175/341 [00:02<00:01, 94.48it/s] Loading weights:  55%|█████▌    | 189/341 [00:02<00:01, 98.04it/s]Loading weights:  59%|█████▉    | 202/341 [00:02<00:01, 84.21it/s]Loading weights:  62%|██████▏   | 213/341 [00:02<00:01, 66.80it/s]Loading weights:  65%|██████▌   | 222/341 [00:02<00:02, 59.37it/s]Loading weights:  68%|██████▊   | 233/341 [00:03<00:01, 65.62it/s]Loading weights:  72%|███████▏  | 247/341 [00:03<00:01, 61.85it/s]Loading weights:  77%|███████▋  | 261/341 [00:03<00:01, 68.57it/s]Loading weights:  81%|████████  | 275/341 [00:03<00:01, 63.07it/s]Loading weights:  85%|████████▍ | 289/341 [00:03<00:00, 64.60it/s]Loading weights:  89%|████████▉ | 303/341 [00:04<00:00, 64.15it/s]Loading weights:  93%|█████████▎| 317/341 [00:04<00:00, 66.28it/s]Loading weights:  97%|█████████▋| 331/341 [00:04<00:00, 69.15it/s]Loading weights: 100%|██████████| 341/341 [00:04<00:00, 74.89it/s]
+  loaded: 25 norms ({'LayerNorm'})
+  scanned in 8.2s
+
+=== bigscience/bloom-560m ===
+Loading weights:   0%|          | 0/293 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 222/293 [00:00<00:00, 2207.08it/s]Loading weights: 100%|██████████| 293/293 [00:00<00:00, 1352.84it/s]
+  loaded: 50 norms ({'LayerNorm'})
+  scanned in 2.6s
+
+=== HuggingFaceTB/SmolLM2-135M ===
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 4539.24it/s]
+  loaded: 61 norms ({'LlamaRMSNorm'})
+  scanned in 0.6s
+
+=== stabilityai/stablelm-3b-4e1t ===
+Loading weights:   0%|          | 0/356 [00:00<?, ?it/s]Loading weights:   0%|          | 1/356 [00:00<05:01,  1.18it/s]Loading weights:  11%|█         | 38/356 [00:01<00:07, 45.14it/s]Loading weights:  14%|█▍        | 49/356 [00:01<00:06, 50.04it/s]Loading weights:  16%|█▋        | 58/356 [00:01<00:05, 51.44it/s]Loading weights:  19%|█▊        | 66/356 [00:01<00:06, 48.00it/s]Loading weights:  20%|██        | 72/356 [00:01<00:06, 44.91it/s]Loading weights:  22%|██▏       | 79/356 [00:01<00:05, 49.20it/s]Loading weights:  24%|██▍       | 85/356 [00:02<00:06, 39.00it/s]Loading weights:  26%|██▌       | 93/356 [00:02<00:06, 40.26it/s]Loading weights:  28%|██▊       | 98/356 [00:02<00:06, 38.40it/s]Loading weights:  32%|███▏      | 115/356 [00:02<00:05, 47.25it/s]Loading weights:  35%|███▌      | 126/356 [00:03<00:05, 43.98it/s]Loading weights:  37%|███▋      | 133/356 [00:03<00:04, 44.69it/s]Loading weights:  39%|███▉      | 138/356 [00:03<00:05, 37.65it/s]Loading weights:  42%|████▏     | 148/356 [00:03<00:05, 36.68it/s]Loading weights:  45%|████▍     | 159/356 [00:03<00:05, 37.40it/s]Loading weights:  47%|████▋     | 167/356 [00:04<00:04, 43.05it/s]Loading weights:  48%|████▊     | 172/356 [00:04<00:05, 34.04it/s]Loading weights:  51%|█████     | 181/356 [00:04<00:04, 36.30it/s]Loading weights:  53%|█████▎    | 189/356 [00:04<00:04, 41.59it/s]Loading weights:  54%|█████▍    | 194/356 [00:04<00:04, 35.76it/s]Loading weights:  56%|█████▌    | 200/356 [00:05<00:04, 38.52it/s]Loading weights:  58%|█████▊    | 205/356 [00:05<00:04, 33.89it/s]Loading weights:  60%|██████    | 214/356 [00:05<00:03, 35.55it/s]Loading weights:  63%|██████▎   | 225/356 [00:05<00:03, 36.30it/s]Loading weights:  65%|██████▌   | 233/356 [00:05<00:02, 41.35it/s]Loading weights:  67%|██████▋   | 238/356 [00:06<00:03, 32.62it/s]Loading weights:  69%|██████▉   | 247/356 [00:06<00:03, 32.81it/s]Loading weights:  72%|███████▏  | 256/356 [00:06<00:02, 41.46it/s]Loading weights:  74%|███████▎  | 262/356 [00:06<00:02, 36.03it/s]Loading weights:  76%|███████▌  | 269/356 [00:07<00:02, 33.27it/s]Loading weights:  78%|███████▊  | 277/356 [00:07<00:01, 40.77it/s]Loading weights:  79%|███████▉  | 283/356 [00:07<00:02, 34.71it/s]Loading weights:  82%|████████▏ | 291/356 [00:07<00:01, 35.56it/s]Loading weights:  84%|████████▍ | 299/356 [00:07<00:01, 42.97it/s]Loading weights:  86%|████████▌ | 305/356 [00:07<00:01, 37.05it/s]Loading weights:  88%|████████▊ | 313/356 [00:08<00:01, 33.42it/s]Loading weights:  90%|████████▉ | 320/356 [00:08<00:00, 38.93it/s]Loading weights:  91%|█████████▏| 325/356 [00:08<00:00, 33.39it/s]Loading weights:  94%|█████████▍| 335/356 [00:08<00:00, 36.91it/s]Loading weights:  96%|█████████▌| 342/356 [00:08<00:00, 40.95it/s]Loading weights:  97%|█████████▋| 347/356 [00:09<00:00, 32.74it/s]Loading weights: 100%|██████████| 356/356 [00:09<00:00, 38.48it/s]
+  loaded: 65 norms ({'LayerNorm'})
+  scanned in 314.8s
+
+=== allenai/OLMo-1B-hf ===
+Loading weights:   0%|          | 0/113 [00:00<?, ?it/s]Loading weights: 100%|██████████| 113/113 [00:00<00:00, 4873.44it/s]
+  loaded: 33 norms ({'OlmoLayerNorm'})
+  scanned in 12.3s
+
+=== EleutherAI/pythia-1.4b ===
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<02:34,  1.88it/s]Loading weights:  21%|██        | 60/292 [00:00<00:01, 118.39it/s]Loading weights:  30%|██▉       | 87/292 [00:00<00:01, 120.76it/s]Loading weights:  37%|███▋      | 108/292 [00:01<00:01, 121.82it/s]Loading weights:  45%|████▌     | 132/292 [00:01<00:01, 128.77it/s]Loading weights:  51%|█████     | 149/292 [00:01<00:01, 83.80it/s] Loading weights:  55%|█████▌    | 162/292 [00:01<00:01, 77.25it/s]Loading weights:  59%|█████▉    | 173/292 [00:01<00:01, 79.36it/s]Loading weights:  63%|██████▎   | 183/292 [00:02<00:01, 68.79it/s]Loading weights:  66%|██████▌   | 192/292 [00:02<00:01, 68.18it/s]Loading weights:  70%|██████▉   | 204/292 [00:02<00:01, 66.60it/s]Loading weights:  73%|███████▎  | 212/292 [00:02<00:01, 66.38it/s]Loading weights:  75%|███████▌  | 220/292 [00:02<00:01, 64.14it/s]Loading weights:  78%|███████▊  | 228/292 [00:02<00:01, 62.69it/s]Loading weights:  82%|████████▏ | 240/292 [00:03<00:00, 67.44it/s]Loading weights:  86%|████████▋ | 252/292 [00:03<00:00, 76.44it/s]Loading weights:  89%|████████▉ | 260/292 [00:03<00:00, 68.21it/s]Loading weights:  93%|█████████▎| 272/292 [00:03<00:00, 73.31it/s]Loading weights:  96%|█████████▌| 280/292 [00:03<00:00, 70.16it/s]Loading weights:  99%|█████████▉| 290/292 [00:03<00:00, 74.16it/s]Loading weights: 100%|██████████| 292/292 [00:03<00:00, 78.46it/s]
+  loaded: 49 norms ({'LayerNorm'})
+  scanned in 9.1s
+
+results: /Users/pedro/Desktop/eml_v2/results/e17_extended_scan.tsv, /Users/pedro/Desktop/eml_v2/results/e17_extended_scan.json
